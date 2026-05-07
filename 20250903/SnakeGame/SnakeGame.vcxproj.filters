@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="CGameManager.cpp">
+      <Filter>01. GameManager</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="SnakeGame.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="CMap.cpp">
+      <Filter>02. Objects\00. Map</Filter>
+    </ClCompile>
+    <ClCompile Include="CSnake.cpp">
+      <Filter>02. Objects\01. Snake</Filter>
+    </ClCompile>
+    <ClCompile Include="CApple.cpp">
+      <Filter>02. Objects\02. Apple</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CGameManager.h">
+      <Filter>01. GameManager</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Snake_Define.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Snake_Function.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Snake_Struct.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Snake_Enum.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CMap.h">
+      <Filter>02. Objects\00. Map</Filter>
+    </ClInclude>
+    <ClInclude Include="CSnake.h">
+      <Filter>02. Objects\01. Snake</Filter>
+    </ClInclude>
+    <ClInclude Include="CApple.h">
+      <Filter>02. Objects\02. Apple</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="01. GameManager">
+      <UniqueIdentifier>{7917fb6d-87e3-4019-9517-6da6325ca0e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{44722bb9-7687-4584-b16f-181f10cb4ef4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects">
+      <UniqueIdentifier>{1eb8ede6-6e6f-4420-87b9-70d1e78f3e29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. Define">
+      <UniqueIdentifier>{fb096713-49de-4e60-8849-4dca465e220c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects\00. Map">
+      <UniqueIdentifier>{d5ecabb0-3395-4125-8ed1-7512bd14fb83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects\01. Snake">
+      <UniqueIdentifier>{1c5a8e35-9e34-4294-bf7e-69ad7ae1820e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects\02. Apple">
+      <UniqueIdentifier>{f6a7f12c-5944-46bf-aa1c-f7579ff18d75}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

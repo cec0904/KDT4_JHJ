@@ -1,0 +1,70 @@
+1). 지금 CScene 안에 friend class CSceneManager;이다.
+
+2) 즉 Client는 Engine을 몰라야하는데 알고 있는 상황이다. (결국 CScene에 접근할 수 있는 상황)
+
+3) 결론 CSceneManager를 엔진 라이브러리 옳기자
+
+4) 따로... CSceneManager에서 #include "CSceneMain을 인클루드 하지 말고,"
+
+5) 따로 생성하도록 주입(?) 하도록 클래스를 둬야하나?
+
+
+// Gameinfo.h (O)
+// ProfileManager.h (O)
+// ProfileManager.cpp (O)
+
+// CollisionQuadTree.cpp (O)
+
+// ColliderBase.h (O)
+
+// ColliderBase.cpp (O)
+
+// ColliderAABB2D.h (O)
+
+// ColliderAABB2D.cpp (O)
+
+// Collision.h (O)
+
+// Collision.cpp (O)
+
+// SceneMain.cpp (O)
+
+// PlayerObject.cpp (O)
+
+// MonsterObject.cpp (O)
+
+// BulletObject.h (O)
+
+// GameManager.cpp (O)
+
+
+
+// TransformCBuffer.cpp (O)
+
+// ShaderManager.cpp (O)
+
+// ColliderCBuffer.cpp (O)
+
+// CBufferContainer.h (O)
+
+// ColorMesh.fx (O)
+
+// CBufferContainer.h (O)
+
+// CollisionQuadTree.cpp (O)
+
+// CollisionQuadTree.h (O)
+
+// ColliderBase.h (O)
+
+// ColliderBase.cpp (O)
+
+
+
+// ColliderBase.h (O)
+
+// ColliderBase.cpp (O)
+
+//BulletObject.h (O)
+
+// BulletObject.cpp (O)

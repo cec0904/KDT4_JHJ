@@ -1,0 +1,18 @@
+/*
+* [데미지 공식]
+* 알고리즘: 방어력 기반 피해 흡수
+  기본 개념
+- 방어력 1당 일정량의 피해를 흡수하도록 설계
+- 예: 방어력 1당 2 데미지 흡수 → 방어력 3이면 6 데미지 감소
+
+* int rawDamage = monster->GetAttack();
+int defense = player->GetArmor(); // 예: 3
+int absorbed = defense * 2;       // 방어력 1당 2 흡수
+int finalDamage = rawDamage - absorbed;
+
+if (finalDamage < 1) finalDamage = 1; // 최소 피해 보장
+player->GetHp() -= finalDamage;
+
+메모해서 다음에도 써먹자! 항상 노션에 정리!!
+
+*/

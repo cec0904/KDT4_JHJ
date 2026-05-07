@@ -1,0 +1,645 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{6d3b254a-3bf4-48e1-a915-e0bf5a59bcb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. Define">
+      <UniqueIdentifier>{7d96e898-66a8-4c9e-b775-3dbcefa466bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Utility">
+      <UniqueIdentifier>{2c5de38b-039a-4705-943d-79ced107409c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Utility\01. GameEngineMemoryDebuger">
+      <UniqueIdentifier>{0f860d35-cff1-4ce5-8482-b978c49ab442}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Utility\02. GameEngineMath">
+      <UniqueIdentifier>{f9b20fd5-8313-431e-a97e-33879a925fcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.System">
+      <UniqueIdentifier>{a5998794-652a-4724-8bd0-7944bfbec5f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.System\01. GameEngineGraphicDevice">
+      <UniqueIdentifier>{32e34bd5-a74e-4518-9ed2-5cb731cc9c1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.System\02. GameEngineTimer">
+      <UniqueIdentifier>{6aa6fc5b-d7ff-4bda-af44-df453a44b29e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Utility\99. GameEngineConsole">
+      <UniqueIdentifier>{6116ad48-c421-4051-8eb0-9c8d5a222a87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Asset">
+      <UniqueIdentifier>{bdce3fcd-17d0-4d6e-9fcd-d33c74691358}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Asset\01. Mesh">
+      <UniqueIdentifier>{f98bb181-e0ee-4eaf-9069-4c640666bc11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Asset\01. Mesh\01. StaticMesh">
+      <UniqueIdentifier>{92676014-5eb9-42f5-9aa0-2077b97150ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Share">
+      <UniqueIdentifier>{ab6bc376-7d2f-4c0d-9ffd-e0c865b42560}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager">
+      <UniqueIdentifier>{d1078d3c-2f6d-4b2b-b526-d9227ce00532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Utility\03. GameEngineConvert">
+      <UniqueIdentifier>{ccffd370-6359-49e1-8fe3-92bed9f5c0c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager\01. Mesh_Mgr">
+      <UniqueIdentifier>{cb0e1110-e638-4bbb-8173-6f96e48a646b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager\02. Asset_Mgr">
+      <UniqueIdentifier>{127fb0d9-4ee4-4f12-a855-d865f7d52dea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Share\01. Object">
+      <UniqueIdentifier>{1c288f58-729c-4bbe-a95b-3d88d0ed468f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager\03. Shader_Mgr">
+      <UniqueIdentifier>{a4a3838e-836b-4f72-b83d-ac4e06e3275b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. PreCompileHeader">
+      <UniqueIdentifier>{2ba9346f-216a-4828-b6e7-1945bfdd24f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader">
+      <UniqueIdentifier>{d5f6d0a9-dd67-4717-ab49-27faae263ee9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\01. GraphicShader">
+      <UniqueIdentifier>{b69a4313-57e2-4f61-ac97-999a11ef8213}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\02. ComputeShader">
+      <UniqueIdentifier>{92c5b5c1-6121-4872-aef8-eea4c23d4e8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\03. ColorMeshShader">
+      <UniqueIdentifier>{d859a5c0-45a7-4510-a2c3-f3021620f958}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\04. ConstantBuffer">
+      <UniqueIdentifier>{2cdcc7ab-1419-431e-8d7e-d5230988d63a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\04. ConstantBuffer\01. Transform">
+      <UniqueIdentifier>{2fb90908-f74f-419a-a5cd-b6a2e0697f2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07. GameEngineScene">
+      <UniqueIdentifier>{658136e7-0061-4d31-8ff8-bbda8e40c021}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07. GameEngineScene\01.SceneObject">
+      <UniqueIdentifier>{f81c15cd-3a71-4c05-b269-5dbd971c498e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent">
+      <UniqueIdentifier>{6350cb19-3e57-4e2d-8737-351b0a285213}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\01. CSceneComponent">
+      <UniqueIdentifier>{34f7bb96-e7d3-48b3-ae39-3d86c9500a7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.System\03. GameEngineInput">
+      <UniqueIdentifier>{53df9286-4984-4acf-b1f9-fbcebadbec04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\01. CSceneComponent\00. MeshComponent">
+      <UniqueIdentifier>{c0c05c5d-52f5-42da-97a6-b2539e3ea42e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\02. NoneSceneComponent">
+      <UniqueIdentifier>{83cd8c3b-88f7-47d9-ad3a-e50c5ef4630d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\02. NoneSceneComponent\00. Movement_Component">
+      <UniqueIdentifier>{39d0ab5f-3dca-49a9-b064-fe47374ae72b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\02. NoneSceneComponent\01. Rotation_Component">
+      <UniqueIdentifier>{732979cf-1c60-43c8-9d89-1a51e1fad1ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager\04. Camera_Mgr">
+      <UniqueIdentifier>{d51652b9-ca65-4df3-869f-8d802143d059}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\01. CSceneComponent\01. CameraComponent">
+      <UniqueIdentifier>{01544c2e-997a-4fc8-8e31-ac4bcca95e5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.System\04. GameEngineImGui">
+      <UniqueIdentifier>{0d3821b0-19e5-4508-bbed-aa9906219f31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent">
+      <UniqueIdentifier>{81469bae-c3fd-44e5-828f-1e94e402c1c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent\01. AABB">
+      <UniqueIdentifier>{97acd658-f285-4b28-a88d-61927a367e06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent\00.Base">
+      <UniqueIdentifier>{46f904c9-c1e0-43eb-a1b4-6f92945d61fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent\02. CollisionQuadTree">
+      <UniqueIdentifier>{61828673-2dd2-4a71-9a35-926dbfac9dad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent\04. CSceneCollision">
+      <UniqueIdentifier>{5abab29e-3ab5-4ebb-9324-2b25949ed19a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\05. FrameMeshShader">
+      <UniqueIdentifier>{f5349e20-e4f7-4df5-9f47-229943578661}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Manager\05. Profile_Mgr">
+      <UniqueIdentifier>{d5844834-2b0e-46ba-96f0-c485305081f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. GameEngineShader\04. ConstantBuffer\02. Collider">
+      <UniqueIdentifier>{0903ad8a-1391-48d4-9549-162256b54f88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Share\02. SharedPtr">
+      <UniqueIdentifier>{42ce5fb7-c3aa-4b64-bcd4-3818b972da7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External">
+      <UniqueIdentifier>{26368ff2-f262-4240-a799-3ac88e927178}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Header">
+      <UniqueIdentifier>{3e9ccb12-2640-4604-8402-a20f6c72848c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Header\01. Effects11">
+      <UniqueIdentifier>{e98374ad-2e81-4001-9d21-f7436d48e79c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Header\02. DirectXTK">
+      <UniqueIdentifier>{da43f16c-e354-4103-aa48-4daa4dd55840}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Lib">
+      <UniqueIdentifier>{2a411a36-0a3d-4c2c-a651-ec3997081ef0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Lib\01. Effects11">
+      <UniqueIdentifier>{9be60404-964c-4261-9388-2224fa9c1347}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\Lib\02. DirectXTK">
+      <UniqueIdentifier>{3243e99f-a674-4b7b-8f33-06ceff74c10d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\ImGui">
+      <UniqueIdentifier>{33a9a98a-3e65-4703-a531-f05ab533f73e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\ImGui\00. imgui">
+      <UniqueIdentifier>{afdecfd4-f7dd-4724-ab39-b66259b01068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="100. External\ImGui\01. sources">
+      <UniqueIdentifier>{819d1a55-865b-4435-a579-80e2a89f693c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08. GameEngineComponent\03. CColliderComponent\02. Sphere2D">
+      <UniqueIdentifier>{d99d8647-26ed-4c94-ba96-4cc639859d61}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Struct_List.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Macro.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Defines.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CMemoryDebuger.h">
+      <Filter>02. Utility\01. GameEngineMemoryDebuger</Filter>
+    </ClInclude>
+    <ClInclude Include="CTimer.h">
+      <Filter>01.System\02. GameEngineTimer</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_EnumClass.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="FVector2D.h">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClInclude>
+    <ClInclude Include="FVector3D.h">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClInclude>
+    <ClInclude Include="FVector4D.h">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClInclude>
+    <ClInclude Include="CDevice.h">
+      <Filter>01.System\01. GameEngineGraphicDevice</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_DirectX.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_STL.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameEngineConsole.h">
+      <Filter>02. Utility\99. GameEngineConsole</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Typedef.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CAssetManager.h">
+      <Filter>05. Manager\02. Asset_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CAsset.h">
+      <Filter>03. Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="CMesh.h">
+      <Filter>03. Asset\01. Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="CStaticMesh.h">
+      <Filter>03. Asset\01. Mesh\01. StaticMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Function.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameEngineStringConvert.h">
+      <Filter>02. Utility\03. GameEngineConvert</Filter>
+    </ClInclude>
+    <ClInclude Include="CMeshManager.h">
+      <Filter>05. Manager\01. Mesh_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CSharedPtr.h">
+      <Filter>04. Share\02. SharedPtr</Filter>
+    </ClInclude>
+    <ClInclude Include="CObject.h">
+      <Filter>04. Share\01. Object</Filter>
+    </ClInclude>
+    <ClInclude Include="CShaderManager.h">
+      <Filter>05. Manager\03. Shader_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CShader.h">
+      <Filter>06. GameEngineShader</Filter>
+    </ClInclude>
+    <ClInclude Include="ComputeShader.h">
+      <Filter>06. GameEngineShader\02. ComputeShader</Filter>
+    </ClInclude>
+    <ClInclude Include="CColorMeshShader.h">
+      <Filter>06. GameEngineShader\03. ColorMeshShader</Filter>
+    </ClInclude>
+    <ClInclude Include="CGraphicShader.h">
+      <Filter>06. GameEngineShader\01. GraphicShader</Filter>
+    </ClInclude>
+    <ClInclude Include="FMatrix.h">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_Math.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\d3dx11effect.h">
+      <Filter>100. External\Header\01. Effects11</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Audio.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\BufferHelpers.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\CommonStates.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\DDSTextureLoader.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\DirectXHelpers.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Effects.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GamePad.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GeometricPrimitive.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GraphicsMemory.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Keyboard.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Model.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Mouse.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\PostProcess.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\PrimitiveBatch.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\ScreenGrab.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SimpleMath.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SpriteBatch.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SpriteFont.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\VertexTypes.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\WICTextureLoader.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\XboxDDSTextureLoader.h">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </ClInclude>
+    <ClInclude Include="CConstantBuffer.h">
+      <Filter>06. GameEngineShader\04. ConstantBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="CConstantBufferData.h">
+      <Filter>06. GameEngineShader\04. ConstantBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="CTransformCBuffer.h">
+      <Filter>06. GameEngineShader\04. ConstantBuffer\01. Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine_CBufferContainer.h">
+      <Filter>97. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene.h">
+      <Filter>07. GameEngineScene</Filter>
+    </ClInclude>
+    <ClInclude Include="CComponent.h">
+      <Filter>08. GameEngineComponent</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneObject.h">
+      <Filter>07. GameEngineScene\01.SceneObject</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneComponent.h">
+      <Filter>08. GameEngineComponent\01. CSceneComponent</Filter>
+    </ClInclude>
+    <ClInclude Include="CMeshComponent.h">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\00. MeshComponent</Filter>
+    </ClInclude>
+    <ClInclude Include="CStaticMeshComponent.h">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\00. MeshComponent</Filter>
+    </ClInclude>
+    <ClInclude Include="CInput.h">
+      <Filter>01.System\03. GameEngineInput</Filter>
+    </ClInclude>
+    <ClInclude Include="CMovementComponent.h">
+      <Filter>08. GameEngineComponent\02. NoneSceneComponent\00. Movement_Component</Filter>
+    </ClInclude>
+    <ClInclude Include="CRotationComponent.h">
+      <Filter>08. GameEngineComponent\02. NoneSceneComponent\01. Rotation_Component</Filter>
+    </ClInclude>
+    <ClInclude Include="CCameraManager.h">
+      <Filter>05. Manager\04. Camera_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CCameraComponent.h">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\01. CameraComponent</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imconfig.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imgui.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_internal.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_impl_dx11.h">
+      <Filter>100. External\ImGui\01. sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_impl_win32.h">
+      <Filter>100. External\ImGui\01. sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_rectpack.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_textedit.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_truetype.h">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="CImGui.h">
+      <Filter>01.System\04. GameEngineImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="CColliderAABB2D.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\01. AABB</Filter>
+    </ClInclude>
+    <ClInclude Include="CColliderBase.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\00.Base</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionQuadTree.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\02. CollisionQuadTree</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneCollision.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\04. CSceneCollision</Filter>
+    </ClInclude>
+    <ClInclude Include="CFrameMeshShader.h">
+      <Filter>06. GameEngineShader\05. FrameMeshShader</Filter>
+    </ClInclude>
+    <ClInclude Include="CProfileManager.h">
+      <Filter>05. Manager\05. Profile_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollision.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\00.Base</Filter>
+    </ClInclude>
+    <ClInclude Include="CColliderCBuffer.h">
+      <Filter>06. GameEngineShader\04. ConstantBuffer\02. Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="CObjectSpawnPoint.h">
+      <Filter>04. Share</Filter>
+    </ClInclude>
+    <ClInclude Include="CColliderSphere2D.h">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\02. Sphere2D</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClCompile>
+    <ClCompile Include="CMemoryDebuger.cpp">
+      <Filter>02. Utility\01. GameEngineMemoryDebuger</Filter>
+    </ClCompile>
+    <ClCompile Include="CTimer.cpp">
+      <Filter>01.System\02. GameEngineTimer</Filter>
+    </ClCompile>
+    <ClCompile Include="FVector4D.cpp">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClCompile>
+    <ClCompile Include="CDevice.cpp">
+      <Filter>01.System\01. GameEngineGraphicDevice</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameEngineConsole.cpp">
+      <Filter>02. Utility\99. GameEngineConsole</Filter>
+    </ClCompile>
+    <ClCompile Include="CAssetManager.cpp">
+      <Filter>05. Manager\02. Asset_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CAsset.cpp">
+      <Filter>03. Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="CMesh.cpp">
+      <Filter>03. Asset\01. Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="CStaticMesh.cpp">
+      <Filter>03. Asset\01. Mesh\01. StaticMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameEngineStringConvert.cpp">
+      <Filter>02. Utility\03. GameEngineConvert</Filter>
+    </ClCompile>
+    <ClCompile Include="CMeshManager.cpp">
+      <Filter>05. Manager\01. Mesh_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CObject.cpp">
+      <Filter>04. Share\01. Object</Filter>
+    </ClCompile>
+    <ClCompile Include="CShaderManager.cpp">
+      <Filter>05. Manager\03. Shader_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CShader.cpp">
+      <Filter>06. GameEngineShader</Filter>
+    </ClCompile>
+    <ClCompile Include="ComputeShader.cpp">
+      <Filter>06. GameEngineShader\02. ComputeShader</Filter>
+    </ClCompile>
+    <ClCompile Include="CColorMeshShader.cpp">
+      <Filter>06. GameEngineShader\03. ColorMeshShader</Filter>
+    </ClCompile>
+    <ClCompile Include="CGraphicShader.cpp">
+      <Filter>06. GameEngineShader\01. GraphicShader</Filter>
+    </ClCompile>
+    <ClCompile Include="CConstantBuffer.cpp">
+      <Filter>06. GameEngineShader\04. ConstantBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="CConstantBufferData.cpp">
+      <Filter>06. GameEngineShader\04. ConstantBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="CTransformCBuffer.cpp">
+      <Filter>06. GameEngineShader\04. ConstantBuffer\01. Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene.cpp">
+      <Filter>07. GameEngineScene</Filter>
+    </ClCompile>
+    <ClCompile Include="CComponent.cpp">
+      <Filter>08. GameEngineComponent</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneObject.cpp">
+      <Filter>07. GameEngineScene\01.SceneObject</Filter>
+    </ClCompile>
+    <ClCompile Include="FVector3D.cpp">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneComponent.cpp">
+      <Filter>08. GameEngineComponent\01. CSceneComponent</Filter>
+    </ClCompile>
+    <ClCompile Include="CMeshComponent.cpp">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\00. MeshComponent</Filter>
+    </ClCompile>
+    <ClCompile Include="CStaticMeshComponent.cpp">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\00. MeshComponent</Filter>
+    </ClCompile>
+    <ClCompile Include="FVector2D.cpp">
+      <Filter>02. Utility\02. GameEngineMath</Filter>
+    </ClCompile>
+    <ClCompile Include="CInput.cpp">
+      <Filter>01.System\03. GameEngineInput</Filter>
+    </ClCompile>
+    <ClCompile Include="CMovementComponent.cpp">
+      <Filter>08. GameEngineComponent\02. NoneSceneComponent\00. Movement_Component</Filter>
+    </ClCompile>
+    <ClCompile Include="CRotationComponent.cpp">
+      <Filter>08. GameEngineComponent\02. NoneSceneComponent\01. Rotation_Component</Filter>
+    </ClCompile>
+    <ClCompile Include="CCameraManager.cpp">
+      <Filter>05. Manager\04. Camera_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CCameraComponent.cpp">
+      <Filter>08. GameEngineComponent\01. CSceneComponent\01. CameraComponent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui.cpp">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_demo.cpp">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_draw.cpp">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_tables.cpp">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_widgets.cpp">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_impl_dx11.cpp">
+      <Filter>100. External\ImGui\01. sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_impl_win32.cpp">
+      <Filter>100. External\ImGui\01. sources</Filter>
+    </ClCompile>
+    <ClCompile Include="CImGui.cpp">
+      <Filter>01.System\04. GameEngineImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="CColliderAABB2D.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\01. AABB</Filter>
+    </ClCompile>
+    <ClCompile Include="CColliderBase.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\00.Base</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionQuadTree.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\02. CollisionQuadTree</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneCollision.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\04. CSceneCollision</Filter>
+    </ClCompile>
+    <ClCompile Include="CFrameMeshShader.cpp">
+      <Filter>06. GameEngineShader\05. FrameMeshShader</Filter>
+    </ClCompile>
+    <ClCompile Include="CProfileManager.cpp">
+      <Filter>05. Manager\05. Profile_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollision.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\00.Base</Filter>
+    </ClCompile>
+    <ClCompile Include="CColliderCBuffer.cpp">
+      <Filter>06. GameEngineShader\04. ConstantBuffer\02. Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="CSharedPtr.cpp">
+      <Filter>04. Share\02. SharedPtr</Filter>
+    </ClCompile>
+    <ClCompile Include="CObjectSpawnPoint.cpp">
+      <Filter>04. Share</Filter>
+    </ClCompile>
+    <ClCompile Include="CColliderSphere2D.cpp">
+      <Filter>08. GameEngineComponent\03. CColliderComponent\02. Sphere2D</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\EngineSDK\Header\DirectXTK\SimpleMath.inl">
+      <Filter>100. External\Header\02. DirectXTK</Filter>
+    </None>
+    <None Include="..\EngineSDK\Lib\Effects11\Effects11.pdb">
+      <Filter>100. External\Lib\01. Effects11</Filter>
+    </None>
+    <None Include="..\EngineSDK\Lib\Effects11\Effects11d.pdb">
+      <Filter>100. External\Lib\01. Effects11</Filter>
+    </None>
+    <None Include="..\EngineSDK\Lib\DirectXTK\DirectXTK.pdb">
+      <Filter>100. External\Lib\02. DirectXTK</Filter>
+    </None>
+    <None Include="..\EngineSDK\Lib\DirectXTK\DirectXTKd.pdb">
+      <Filter>100. External\Lib\02. DirectXTK</Filter>
+    </None>
+    <None Include="..\EngineSDK\ImGui\imgui.natstepfilter">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\EngineSDK\Lib\Effects11\Effects11.lib">
+      <Filter>100. External\Lib\01. Effects11</Filter>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\Effects11\Effects11d.lib">
+      <Filter>100. External\Lib\01. Effects11</Filter>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\DirectXTK\DirectXTK.lib">
+      <Filter>100. External\Lib\02. DirectXTK</Filter>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\DirectXTK\DirectXTKd.lib">
+      <Filter>100. External\Lib\02. DirectXTK</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="..\EngineSDK\ImGui\imgui.natvis">
+      <Filter>100. External\ImGui\00. imgui</Filter>
+    </Natvis>
+  </ItemGroup>
+</Project>

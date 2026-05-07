@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{4e899389-3080-428d-87a6-e35c1775fbe0}</ProjectGuid>
+    <RootNamespace>Engine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+    <Import Project="..\Shader\Shader.vcxitems" Label="Shared" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>../EngineSDK/Lib/Engine/</OutDir>
+    <IntDir>../Engine_Intermediate/</IntDir>
+    <TargetName>$(ProjectName)_d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>../EngineSDK/Lib/Engine/</OutDir>
+    <IntDir>../Engine_Intermediate/</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>../;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>CD "$(SolutionDir)"
+CALL "$(SolutionDir)\UpdateLib.bat"</Command>
+      <Message>UpdateLib.bat 실행...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>../;../EngineSDK/;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>CD "$(SolutionDir)"
+CALL "$(SolutionDir)\UpdateLib.bat"</Command>
+      <Message>UpdateLib.bat 실행...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\EngineSDK\Header\d3dx11effect.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTex\DirectXTex.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Audio.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\BufferHelpers.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\CommonStates.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\DDSTextureLoader.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\DirectXHelpers.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Effects.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GamePad.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GeometricPrimitive.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\GraphicsMemory.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Keyboard.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Model.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\Mouse.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\PostProcess.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\PrimitiveBatch.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\ScreenGrab.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SimpleMath.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SpriteBatch.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\SpriteFont.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\VertexTypes.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\WICTextureLoader.h" />
+    <ClInclude Include="..\EngineSDK\Header\DirectXTK\XboxDDSTextureLoader.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod.hpp" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_codec.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_common.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_dsp.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_dsp_effects.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_errors.h" />
+    <ClInclude Include="..\EngineSDK\Header\Fmod\fmod_output.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imconfig.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imgui.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imgui_internal.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_textedit.h" />
+    <ClInclude Include="..\EngineSDK\ImGui\imstb_truetype.h" />
+    <ClInclude Include="..\EngineSDK\Jsoncpp\json.hpp" />
+    <ClInclude Include="CAnimation2D.h" />
+    <ClInclude Include="CAnimation2DCBuffer.h" />
+    <ClInclude Include="CAnimation2DData.h" />
+    <ClInclude Include="CAnimation2DManager.h" />
+    <ClInclude Include="CAnimation2DSequence.h" />
+    <ClInclude Include="CAsset.h" />
+    <ClInclude Include="CAssetManager.h" />
+    <ClInclude Include="CAudioComponent.h" />
+    <ClInclude Include="CBlendState.h" />
+    <ClInclude Include="CButton.h" />
+    <ClInclude Include="CCameraComponent.h" />
+    <ClInclude Include="CCameraManager.h" />
+    <ClInclude Include="CColliderAABB2D.h" />
+    <ClInclude Include="CColliderBase.h" />
+    <ClInclude Include="CColliderCBuffer.h" />
+    <ClInclude Include="CColliderLine2D.h" />
+    <ClInclude Include="CColliderOBB2D.h" />
+    <ClInclude Include="CColliderPixel.h" />
+    <ClInclude Include="CColliderSphere2D.h" />
+    <ClInclude Include="CCollision.h" />
+    <ClInclude Include="CCollisionQuadTree.h" />
+    <ClInclude Include="CColorMeshShader.h" />
+    <ClInclude Include="CComponent.h" />
+    <ClInclude Include="CConstantBuffer.h" />
+    <ClInclude Include="CConstantBufferData.h" />
+    <ClInclude Include="CDepthStencilState.h" />
+    <ClInclude Include="CDevice.h" />
+    <ClInclude Include="CFont.h" />
+    <ClInclude Include="CFontCollection.h" />
+    <ClInclude Include="CFontManager.h" />
+    <ClInclude Include="CFrameMeshShader.h" />
+    <ClInclude Include="CGameEngineConsole.h" />
+    <ClInclude Include="CGameEngineRandom.h" />
+    <ClInclude Include="CGameEngineCooldownTimer.h" />
+    <ClInclude Include="CGameEngineMath.h" />
+    <ClInclude Include="CGameEngineStringConvert.h" />
+    <ClInclude Include="CGraphicShader.h" />
+    <ClInclude Include="CHeadInfo.h" />
+    <ClInclude Include="CImage.h" />
+    <ClInclude Include="CImGui.h" />
+    <ClInclude Include="CInput.h" />
+    <ClInclude Include="CMaterial.h" />
+    <ClInclude Include="CMaterialCBuffer.h" />
+    <ClInclude Include="CMaterialManager.h" />
+    <ClInclude Include="CMemoryDebuger.h" />
+    <ClInclude Include="CMesh.h" />
+    <ClInclude Include="CMeshComponent.h" />
+    <ClInclude Include="CMeshManager.h" />
+    <ClInclude Include="CMovementComponent.h" />
+    <ClInclude Include="CObject.h" />
+    <ClInclude Include="CObjectSpawnPoint.h" />
+    <ClInclude Include="ComputeShader.h" />
+    <ClInclude Include="CPauseSystem.h" />
+    <ClInclude Include="CProfileManager.h" />
+    <ClInclude Include="CRasterizerState.h" />
+    <ClInclude Include="CRenderManager.h" />
+    <ClInclude Include="CRenderState.h" />
+    <ClInclude Include="CRenderStateManager.h" />
+    <ClInclude Include="CScene.h" />
+    <ClInclude Include="CSceneAssetManager.h" />
+    <ClInclude Include="CSceneCollision.h" />
+    <ClInclude Include="CSceneComponent.h" />
+    <ClInclude Include="CSceneObject.h" />
+    <ClInclude Include="CSceneUIManager.h" />
+    <ClInclude Include="CSceneUIObject.h" />
+    <ClInclude Include="CShader.h" />
+    <ClInclude Include="CShaderManager.h" />
+    <ClInclude Include="CSharedPtr.h" />
+    <ClInclude Include="CSound.h" />
+    <ClInclude Include="CSoundManager.h" />
+    <ClInclude Include="CSpriteCBuffer.h" />
+    <ClInclude Include="CSpriteComponent.h" />
+    <ClInclude Include="CSpriteShader.h" />
+    <ClInclude Include="CStateManager.h" />
+    <ClInclude Include="CStaticMeshComponent.h" />
+    <ClInclude Include="CStaticMesh.h" />
+    <ClInclude Include="CStaticMeshShader.h" />
+    <ClInclude Include="CTextBlock.h" />
+    <ClInclude Include="CTexture.h" />
+    <ClInclude Include="CTextureManager.h" />
+    <ClInclude Include="CTimer.h" />
+    <ClInclude Include="CTransformCBuffer.h" />
+    <ClInclude Include="CUICBuffer.h" />
+    <ClInclude Include="CUIShader.h" />
+    <ClInclude Include="CUserWidget.h" />
+    <ClInclude Include="CWidget.h" />
+    <ClInclude Include="CWidgetComponent.h" />
+    <ClInclude Include="CWindowWidget.h" />
+    <ClInclude Include="Engine_CBufferContainer.h" />
+    <ClInclude Include="Engine_Defines.h" />
+    <ClInclude Include="Engine_DirectX.h" />
+    <ClInclude Include="Engine_EnumClass.h" />
+    <ClInclude Include="Engine_Function.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Engine_Macro.h" />
+    <ClInclude Include="Engine_Math.h" />
+    <ClInclude Include="Engine_STL.h" />
+    <ClInclude Include="Engine_Typedef.h" />
+    <ClInclude Include="Engine_UI_info.h" />
+    <ClInclude Include="FMathDefine.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="FVector2D.h" />
+    <ClInclude Include="FVector3D.h" />
+    <ClInclude Include="FVector4D.h" />
+    <ClInclude Include="FMatrix.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Engine_Struct_List.h" />
+    <ClInclude Include="CRotationComponent.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_demo.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_draw.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_impl_dx11.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_impl_win32.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_tables.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineSDK\ImGui\imgui_widgets.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CAnimation2D.cpp" />
+    <ClCompile Include="CAnimation2DCBuffer.cpp" />
+    <ClCompile Include="CAnimation2DData.cpp" />
+    <ClCompile Include="CAnimation2DManager.cpp" />
+    <ClCompile Include="CAnimation2DSequence.cpp" />
+    <ClCompile Include="CAsset.cpp" />
+    <ClCompile Include="CAssetManager.cpp" />
+    <ClCompile Include="CAudioComponent.cpp" />
+    <ClCompile Include="CBlendState.cpp" />
+    <ClCompile Include="CButton.cpp" />
+    <ClCompile Include="CCameraComponent.cpp" />
+    <ClCompile Include="CCameraManager.cpp" />
+    <ClCompile Include="CColliderAABB2D.cpp" />
+    <ClCompile Include="CColliderBase.cpp" />
+    <ClCompile Include="CColliderCBuffer.cpp" />
+    <ClCompile Include="CColliderLine2D.cpp" />
+    <ClCompile Include="CColliderOBB2D.cpp" />
+    <ClCompile Include="CColliderPixel.cpp" />
+    <ClCompile Include="CColliderSphere2D.cpp" />
+    <ClCompile Include="CCollision.cpp" />
+    <ClCompile Include="CCollisionQuadTree.cpp" />
+    <ClCompile Include="CColorMeshShader.cpp" />
+    <ClCompile Include="CComponent.cpp" />
+    <ClCompile Include="CConstantBuffer.cpp" />
+    <ClCompile Include="CConstantBufferData.cpp" />
+    <ClCompile Include="CDepthStencilState.cpp" />
+    <ClCompile Include="CDevice.cpp" />
+    <ClCompile Include="CFont.cpp" />
+    <ClCompile Include="CFontCollection.cpp" />
+    <ClCompile Include="CFontManager.cpp" />
+    <ClCompile Include="CFrameMeshShader.cpp" />
+    <ClCompile Include="CGameEngineConsole.cpp" />
+    <ClCompile Include="CGameEngineRandom.cpp" />
+    <ClCompile Include="CGameEngineCooldownTimer.cpp" />
+    <ClCompile Include="CGameEngineMath.cpp" />
+    <ClCompile Include="CGameEngineStringConvert.cpp" />
+    <ClCompile Include="CGraphicShader.cpp" />
+    <ClCompile Include="CHeadInfo.cpp" />
+    <ClCompile Include="CImage.cpp" />
+    <ClCompile Include="CImGui.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CInput.cpp" />
+    <ClCompile Include="CMaterial.cpp" />
+    <ClCompile Include="CMaterialCBuffer.cpp" />
+    <ClCompile Include="CMaterialManager.cpp" />
+    <ClCompile Include="CMemoryDebuger.cpp" />
+    <ClCompile Include="CMesh.cpp" />
+    <ClCompile Include="CMeshComponent.cpp" />
+    <ClCompile Include="CMeshManager.cpp" />
+    <ClCompile Include="CMovementComponent.cpp" />
+    <ClCompile Include="CObject.cpp" />
+    <ClCompile Include="CObjectSpawnPoint.cpp" />
+    <ClCompile Include="ComputeShader.cpp" />
+    <ClCompile Include="CPauseSystem.cpp" />
+    <ClCompile Include="CProfileManager.cpp" />
+    <ClCompile Include="CRasterizerState.cpp" />
+    <ClCompile Include="CRenderManager.cpp" />
+    <ClCompile Include="CRenderState.cpp" />
+    <ClCompile Include="CRenderStateManager.cpp" />
+    <ClCompile Include="CScene.cpp" />
+    <ClCompile Include="CSceneAssetManager.cpp" />
+    <ClCompile Include="CSceneCollision.cpp" />
+    <ClCompile Include="CSceneComponent.cpp" />
+    <ClCompile Include="CSceneObject.cpp" />
+    <ClCompile Include="CSceneUIManager.cpp" />
+    <ClCompile Include="CSceneUIObject.cpp" />
+    <ClCompile Include="CShader.cpp" />
+    <ClCompile Include="CShaderManager.cpp" />
+    <ClCompile Include="CSharedPtr.cpp" />
+    <ClCompile Include="CSound.cpp" />
+    <ClCompile Include="CSoundManager.cpp" />
+    <ClCompile Include="CSpriteCBuffer.cpp" />
+    <ClCompile Include="CSpriteComponent.cpp" />
+    <ClCompile Include="CSpriteShader.cpp" />
+    <ClCompile Include="CStateManager.cpp" />
+    <ClCompile Include="CStaticMeshComponent.cpp" />
+    <ClCompile Include="CStaticMesh.cpp" />
+    <ClCompile Include="CStaticMeshShader.cpp" />
+    <ClCompile Include="CTextBlock.cpp" />
+    <ClCompile Include="CTexture.cpp" />
+    <ClCompile Include="CTextureManager.cpp" />
+    <ClCompile Include="CTimer.cpp" />
+    <ClCompile Include="CTransformCBuffer.cpp" />
+    <ClCompile Include="CUICBuffer.cpp" />
+    <ClCompile Include="CUIShader.cpp" />
+    <ClCompile Include="CUserWidget.cpp" />
+    <ClCompile Include="CWidget.cpp" />
+    <ClCompile Include="CWidgetComponent.cpp" />
+    <ClCompile Include="CWindowWidget.cpp" />
+    <ClCompile Include="FVector2D.cpp" />
+    <ClCompile Include="FVector3D.cpp" />
+    <ClCompile Include="FVector4D.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CRotationComponent.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\ColorMesh.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\ColorMesh.hlsl">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Color_Mesh.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.hlsl">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.hlsli">
+      <FileType>Document</FileType>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\EngineSDK\Header\DirectXTex\DirectXTex.inl" />
+    <None Include="..\EngineSDK\Header\DirectXTK\SimpleMath.inl" />
+    <None Include="..\EngineSDK\Header\Fmod\fmod.cs" />
+    <None Include="..\EngineSDK\Header\Fmod\fmod_dsp.cs" />
+    <None Include="..\EngineSDK\Header\Fmod\fmod_errors.cs" />
+    <None Include="..\EngineSDK\ImGui\imgui.ini" />
+    <None Include="..\EngineSDK\ImGui\imgui.natstepfilter" />
+    <None Include="..\EngineSDK\Lib\DirectXTex\DirectXTex.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\DirectXTex\DirectXTexd.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\DirectXTK\DirectXTK.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\DirectXTK\DirectXTKd.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\Effects11\Effects11.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\Effects11\Effects11d.pdb">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\Fmod\fmod.dll">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </None>
+    <None Include="..\EngineSDK\Lib\Fmod\fmodL.dll">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\EngineSDK\Lib\DirectXTex\DirectXTex.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\DirectXTex\DirectXTexd.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\DirectXTK\DirectXTK.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\DirectXTK\DirectXTKd.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\Effects11\Effects11.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\Effects11\Effects11d.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\Fmod\fmodL_vc.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="..\EngineSDK\Lib\Fmod\fmod_vc.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="..\EngineSDK\ImGui\imgui.natvis" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

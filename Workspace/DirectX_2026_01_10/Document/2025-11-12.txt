@@ -1,0 +1,77 @@
+01. CSceneComponent 정리 및 복습
+
+
+//////////////////////////폐지 (해보니까 assert로 막아놓았음)/////////////////////////
+//////////////////////////폐지 (그리고 카메라 투영행렬에 Axis 사용 중...)/////////////////////////
+
+02. EAxis축을 다양하게 만들면 간단하게 대각선 요런것도 싹싹 김치 할 수 있을 듯.
+
+03. 지금은 CPlayerObject가 뒤로 갈떄 
+
+- mMovement->AddMove(mRootComponent->GetAxis(EAxis::Y) * -1); 하고 있지만.
+
+DIAGONAL_TOP_RIGHT,		-> 대각선(오른쪽 위 대각선)
+DIAGONAL_TOP_LEFT,		-> 대각선(왼쪽 위 대각선)
+DIAGONAL_BOTTOM_RIGHT,	-> 대각선(아래쪽 위 대각선)
+DIAGONAL_BOTTOM_LEFT,	-> 대각선()
+
+위 Y * -1.0f -> 아래쪽 -> FLIP Y
+
+오른쪽 X * -1.0f -> FLIP X
+
+////////////////////////////// 2025-11-12 ///////////////////////////
+
+- CColliderLine2D 만들기
+
+- FLine 구조체 만들기 (GameInfo.h)
+
+- CColliderLine2D 설정
+
+- CMeshManager에서 Init() 라인 정보 삽입.(Mesh)
+
+- CColliderLine2D - Init FindMesh, #debug에도!
+
+- CColliderLine2D - 쉐이프 설정도 해주자
+
+- CColliderLine2D - 축값(방향) (Axis)
+
+- Update() - 시작 지점, 끝 위치 지점
+
+- 쿼드트리 크기 설정
+
+- Player 설정
+
+- CColliderLine2D -> SetLineDistance()
+- ColliderLine2D -> SetAxis
+
+- ColliderLine2D -> 디버그 축 바꾸기
+
+- Collision -> 호출, 연산 만들기
+
+- 좌표 3개를 넣어주는 함수 (라인 검사요 CCW) , enum class 추가
+
+Revision: 190
+Author: 20250901
+Date: 2025년 11월 12일 수요일 오후 5:36:26
+Message:
+20251112 라인충돌
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderLine2D.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderLine2D.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/KDT4Framework.vcxproj
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/KDT4Framework.vcxproj.filters
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneCollision.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+
+
+
+

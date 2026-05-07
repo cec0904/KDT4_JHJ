@@ -1,0 +1,168 @@
+.vs/
+**/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.VC.db
+*.VC.VC.opendb
+Browse.VC.db
+
+# =========================
+# Visual Studio build output
+# =========================
+x64/
+x86/
+**/x64/
+**/x86/
+Debug/
+Release/
+**/Debug/
+**/Release/
+bin/
+obj/
+**/bin/
+**/obj/
+
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.cache
+*.tmp
+*.temp
+
+# =========================
+# C++ precompiled / IntelliSense cache
+# =========================
+*.pch
+*.ipch
+*.obj
+
+# =========================
+# Custom C++ intermediate folders
+# =========================
+Client_Intermediate/
+Engine_Intermediate/
+*_Intermediate/
+**/Client_Intermediate/
+**/Engine_Intermediate/
+**/*_Intermediate/
+
+# =========================
+# Unreal Engine generated folders
+# =========================
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+
+**/Binaries/
+**/Build/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# =========================
+# Unreal packaged builds
+# =========================
+Windows/
+WindowsNoEditor/
+Linux/
+LinuxNoEditor/
+Mac/
+MacNoEditor/
+
+**/Windows/
+**/WindowsNoEditor/
+**/Linux/
+**/LinuxNoEditor/
+**/Mac/
+**/MacNoEditor/
+
+# =========================
+# Unreal packaged files
+# =========================
+*.pak
+*.ucas
+*.utoc
+
+Content/Paks/
+**/Content/Paks/
+
+# =========================
+# Unreal generated project files
+# =========================
+*.target
+*.modules
+*.version
+
+# =========================
+# External / marketplace asset packs
+# =========================
+Fantastic_Village_Pack/
+**/Fantastic_Village_Pack/
+
+ResourcePack/
+Resource_Pack/
+**/ResourcePack/
+**/Resource_Pack/
+
+Marketplace/
+ExternalAssets/
+ThirdPartyAssets/
+**/Marketplace/
+**/ExternalAssets/
+**/ThirdPartyAssets/
+
+# =========================
+# Large archive / media files
+# =========================
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# =========================
+# Unreal heavy asset files
+# 백업용 GitHub 업로드에서 제외
+# =========================
+*.uasset
+*.umap
+*.fbx
+*.wav
+*.ogg
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.psd
+*.exr
+*.hdr

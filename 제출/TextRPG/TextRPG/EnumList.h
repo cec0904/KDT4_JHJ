@@ -1,0 +1,121 @@
+#pragma once
+
+enum class ITEM_TYPE
+{
+	NONE,
+	ATTACK_ITEM,
+	ARMOR_ITEM,
+	END
+};
+
+enum class GAME_LOGIC
+{
+	NONE,
+	MAIN_MENU,
+	JOB_SELECT,
+	JOB_CREATE,
+	VILLAGE,
+	SHOP,
+	INVENTORY,
+	MONSTER_SELECT,
+	MONSTER_CREATE,
+	HUNTING,
+	CHURCH,
+	WIN,
+	LOSE,
+	DRAW,
+
+	PLAYER_SAVE_DATA,
+	PLAYER_LOAD_DATA,
+
+	PROGRAM_EXIT,
+	END
+};
+
+enum class MAIN_MENU
+{
+	NONE,
+	GAME_START,
+	GAME_PLAYER_DATA_LOAD,
+	GAME_EXIT,
+	END
+};
+
+enum class JOB_SELECT
+{
+	NONE,
+	WARRIOR,
+	THIEF,
+	MAGE,
+	ARCHER,
+	BACK,
+	END
+};
+
+enum class JOB_CREATE
+{
+	NONE,
+	WARRIOR,
+	THIEF,
+	MAGE,
+	ARCHER,
+	BACK,
+	END
+};
+
+enum class VILLAGE
+{
+	NONE,
+	GO_HUTTING,
+	GO_SHOP,
+	GO_INVENTORY,
+	GO_CHURCH,
+	GO_SAVE_DATA,
+	END
+};
+
+enum class MONSTER_TYPE
+{
+	NONE,
+	GOBLIN,
+	ICE_GOLEM,
+	UNDEAD_KNIGHT,
+	DRAGON,
+	BACK,
+	END
+};
+
+enum class FIGHT
+{
+	NONE,
+	GO_FIGHT,
+	GO_RUN,
+	END
+};
+
+enum class FIGHT_RESULT
+{
+	MONE,
+	WIN,
+	LOSE,
+	DRAW,
+	END
+};
+
+enum class SHOP_SELECT
+{
+	NONE,
+	EQUIP,
+	SELL,
+	PREV,
+	LOOP,
+	END
+};
+
+enum class ROLE_TYPE
+{
+	NONE,
+	PLAYER,
+	MONSTER,
+	END
+};

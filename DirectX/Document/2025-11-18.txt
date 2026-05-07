@@ -1,0 +1,59 @@
+Revision: 194
+Author: 20250901
+Date: 2025년 11월 18일 화요일 오전 9:51:21
+Message:
+20251118 DirectXTex 라이브러리 추가
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.h (O)
+
+
+
+
+
+Revision: 195
+Author: 20250901
+Date: 2025년 11월 18일 화요일 오전 11:01:15
+Message:
+에셋 구조 변경
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Asset.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/Mesh.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Share/Object.h (O)
+
+
+Revision: 196
+Author: 20250901
+Date: 2025년 11월 18일 화요일 오후 4:24:07
+Message:
+텍스쳐 구조 설계 기능 만들어보기 (ps. 아직 미사용)
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+

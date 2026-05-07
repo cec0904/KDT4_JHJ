@@ -1,0 +1,16 @@
+Tag_Warrior
+Tag_Knight
+
+DA_Knight
+DA_Warrior
+
+Character Class Data Asset
+EditableTextBox_IP
+
+BP_Selection_Knight
+
+
+1. 멀리서 Target With Blend가 끝날 때까지는 마우스 클릭 안되도록
+(BOOL 값으로 하면 되겠다.)
+
+2. 두 번째 : 캐릭터 투명하게... 

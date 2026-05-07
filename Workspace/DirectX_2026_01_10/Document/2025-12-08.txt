@@ -1,0 +1,25 @@
+"player_jump_01.wav" (O)
+
+"player_jump_02.wav" (O)
+
+"player_jump_03.wav" (O)
+
+player_land_ground_01.wav (O)
+
+"player_dash_01.wav" (O)
+
+"player_dash_02.wav" (O)
+
+"player_dash_03.wav" (O)
+
+"sfx_player_parry_slap_01.wav" (O)
+
+"player_parry_power_up_hit_01.wav" (O)
+
+"player_parry_power_up_full.wav" (O)
+
+(Target 죽음 사운드)
+"explosion_boss_death_0001.wav"
+
+(기본적인 사운드 추가 완료)
+

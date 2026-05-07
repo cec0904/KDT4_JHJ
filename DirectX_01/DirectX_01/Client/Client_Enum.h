@@ -1,0 +1,13 @@
+#pragma once
+
+BEGIN(Client)
+
+enum eBLADESTATUS
+{
+	BS_NONE,
+	BS_EXTEND,
+	BS_MAINTAIN,
+	BS_RETUEN,
+	BS_END
+};
+END

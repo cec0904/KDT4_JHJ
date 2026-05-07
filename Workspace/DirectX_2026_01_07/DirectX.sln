@@ -1,0 +1,107 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Client", "Client\Client.vcxproj", "{7FBC7E78-0B9B-4E79-B6DF-469B54957460}"
+	ProjectSection(ProjectDependencies) = postProject
+		{4E899389-3080-428D-87A6-E35C1775FBE0} = {4E899389-3080-428D-87A6-E35C1775FBE0}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order_1", "Order_1", "{C8D5274F-AC00-46C7-1F8D-E88E81087A52}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order_2", "Order_2", "{68056C78-790A-43CA-B8BC-EF974BC985BC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Shader", "Shader\Shader.vcxitems", "{4AB48676-2951-4BC9-857C-23CC5B1367A2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order_0", "Order_0", "{596C9FE1-3F61-49A1-BE8E-CF0B843A5ABA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Engine", "Engine\Engine.vcxproj", "{4E899389-3080-428D-87A6-E35C1775FBE0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Document", "Document", "{4D634783-B3E4-47E4-BE3E-EAA5607C1803}"
+	ProjectSection(SolutionItems) = preProject
+		Document\2025-11-07.txt = Document\2025-11-07.txt
+		2025-11-10.txt = 2025-11-10.txt
+		Document\2025-11-10.txt = Document\2025-11-10.txt
+		2025-11-11.txt = 2025-11-11.txt
+		Document\2025-11-11.txt = Document\2025-11-11.txt
+		Document\2025-11-12.txt = Document\2025-11-12.txt
+		Document\2025-11-17.txt = Document\2025-11-17.txt
+		Document\2025-11-18.txt = Document\2025-11-18.txt
+		Document\2025-11-19.txt = Document\2025-11-19.txt
+		Document\2025-11-20.txt = Document\2025-11-20.txt
+		Document\2025-11-21.txt = Document\2025-11-21.txt
+		Document\2025-11-24.txt = Document\2025-11-24.txt
+		Document\2025-11-25.txt = Document\2025-11-25.txt
+		Document\2025-11-26.txt = Document\2025-11-26.txt
+		Document\2025-11-27.txt = Document\2025-11-27.txt
+		Document\2025-11-28.txt = Document\2025-11-28.txt
+		Document\2025-11-29.txt = Document\2025-11-29.txt
+		Document\2025-11-30.txt = Document\2025-11-30.txt
+		Document\2025-12-02.txt = Document\2025-12-02.txt
+		Document\2025-12-03.txt = Document\2025-12-03.txt
+		Document\2025-12-04.txt = Document\2025-12-04.txt
+		Document\2025-12-06.txt = Document\2025-12-06.txt
+		Document\2025-12-07.txt = Document\2025-12-07.txt
+		Document\2025-12-08.txt = Document\2025-12-08.txt
+		Document\2025-12-09.txt = Document\2025-12-09.txt
+		Document\2025-12-10.txt = Document\2025-12-10.txt
+		Document\2025-12-11.txt = Document\2025-12-11.txt
+		Document\2025-12-12.txt = Document\2025-12-12.txt
+		Document\2025-12-15.txt = Document\2025-12-15.txt
+		Document\2025-12-17.txt = Document\2025-12-17.txt
+		Document\2025-12-18.txt = Document\2025-12-18.txt
+		Document\2025-12-19.txt = Document\2025-12-19.txt
+		Document\2025-12-21.txt = Document\2025-12-21.txt
+		Document\2025-12-27.txt = Document\2025-12-27.txt
+		2025-12-31.txt = 2025-12-31.txt
+		Document\2025-12_01.txt = Document\2025-12_01.txt
+		Document\CheckPoint.txt = Document\CheckPoint.txt
+		Document\ToDoList.txt = Document\ToDoList.txt
+		Document\계획표.txt = Document\계획표.txt
+		Document\문제점.png = Document\문제점.png
+		Document\크자이공부.txt = Document\크자이공부.txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Debug|x64.ActiveCfg = Debug|x64
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Debug|x64.Build.0 = Debug|x64
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Debug|x86.ActiveCfg = Debug|Win32
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Debug|x86.Build.0 = Debug|Win32
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Release|x64.ActiveCfg = Release|x64
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Release|x64.Build.0 = Release|x64
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Release|x86.ActiveCfg = Release|Win32
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460}.Release|x86.Build.0 = Release|Win32
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Debug|x64.ActiveCfg = Debug|x64
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Debug|x64.Build.0 = Debug|x64
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Debug|x86.ActiveCfg = Debug|Win32
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Debug|x86.Build.0 = Debug|Win32
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Release|x64.ActiveCfg = Release|x64
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Release|x64.Build.0 = Release|x64
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Release|x86.ActiveCfg = Release|Win32
+		{4E899389-3080-428D-87A6-E35C1775FBE0}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7FBC7E78-0B9B-4E79-B6DF-469B54957460} = {68056C78-790A-43CA-B8BC-EF974BC985BC}
+		{4AB48676-2951-4BC9-857C-23CC5B1367A2} = {596C9FE1-3F61-49A1-BE8E-CF0B843A5ABA}
+		{4E899389-3080-428D-87A6-E35C1775FBE0} = {C8D5274F-AC00-46C7-1F8D-E88E81087A52}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18F681E6-47FD-4A9D-BEEE-CB0B1A36F284}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Shader\Shader.vcxitems*{4ab48676-2951-4bc9-857c-23cc5b1367a2}*SharedItemsImports = 9
+		Shader\Shader.vcxitems*{4e899389-3080-428d-87a6-e35c1775fbe0}*SharedItemsImports = 4
+		Shader\Shader.vcxitems*{7fbc7e78-0b9b-4e79-b6df-469b54957460}*SharedItemsImports = 4
+	EndGlobalSection
+EndGlobal

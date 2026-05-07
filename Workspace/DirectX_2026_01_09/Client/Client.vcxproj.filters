@@ -1,0 +1,1051 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{2c38a50f-0e96-47a3-aed4-50d69277b0c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. WinMain">
+      <UniqueIdentifier>{8a5099e4-0fed-406e-92a6-61612c6f8a48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. PreCompileHeader">
+      <UniqueIdentifier>{17b68858-11b3-4d7c-baad-f174c1846d5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="03. GameClientContent">
+      <UniqueIdentifier>{9eee68c3-21dd-4150-9a3f-d0ca5c8d5170}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore">
+      <UniqueIdentifier>{aaaeb9de-19ae-4610-bcf3-424b561ad0d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore\01. GameManager">
+      <UniqueIdentifier>{9a2f79b8-0841-47b4-a73c-d45e2d0a96b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. Defines">
+      <UniqueIdentifier>{bba358c5-7724-4994-b5d4-6627607a55db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object">
+      <UniqueIdentifier>{414e0049-5ed6-4946-b3dd-5b1dfc0972b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\00. CupHead">
+      <UniqueIdentifier>{f66298c9-b53e-4062-b7b4-fb1787725795}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet">
+      <UniqueIdentifier>{a22bbcce-8967-48d1-b2d3-7777d13f9c62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\099. CupHeadCamera">
+      <UniqueIdentifier>{87c4b0d9-6ee3-43d7-8cee-760637e97732}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects">
+      <UniqueIdentifier>{263fa6cf-e5f3-455e-a9fe-020a6683a86e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\00. Base">
+      <UniqueIdentifier>{830502bb-64c7-49c9-bdc2-32c1fd8b2bd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\01. CPeashotDeathEffect">
+      <UniqueIdentifier>{2c1114d0-9044-468e-83cf-6e68b384c806}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\02. CPeashotSparkEffect">
+      <UniqueIdentifier>{2307004f-ef53-4755-894f-5b5c5b9c22dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\03. CMoveDust">
+      <UniqueIdentifier>{7f5118b2-715e-4b17-9bb2-f9328d1a1b23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\04. CJumpDust">
+      <UniqueIdentifier>{6526c59a-9118-47d0-bced-8c88e2bbb5c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\05. CDashDust">
+      <UniqueIdentifier>{a610da52-8374-4154-9227-22d56e6e0066}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\07. CParryEffect">
+      <UniqueIdentifier>{b529eb1f-378b-4661-8171-c449f4563082}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\00. CupHead\00. CupHeadField">
+      <UniqueIdentifier>{7f1c84f9-7f54-4168-94aa-d8fb1f891296}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\00. CupHead\02. CupHeadOverWorld">
+      <UniqueIdentifier>{f61094fe-2a14-4738-ba16-38945131e7a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\08. CTargetExplosion">
+      <UniqueIdentifier>{cc4d69df-47dd-45c6-aea0-a34494de580f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\09. COverWorldMoveDust">
+      <UniqueIdentifier>{c2de735f-12f4-4fd4-9cc0-7505c7da6f64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\10. CTearDestroyEffect">
+      <UniqueIdentifier>{9f786b93-d605-46d4-9bf9-c9fc444a673b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\11. CParryTearDestroyEffect">
+      <UniqueIdentifier>{d7a683f3-45dc-47a5-a7c4-86a2d1ef2581}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\12. CHitEffect">
+      <UniqueIdentifier>{6671d566-9fd5-4cdc-aa97-e8a76c644ad8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\13. CPotato_Attck_Parry_Effect">
+      <UniqueIdentifier>{5918601c-a26c-45e7-b656-7742fc7dad01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\00. Peashooter">
+      <UniqueIdentifier>{953d3450-c161-4776-a0d4-e45632be39b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\01. Spread">
+      <UniqueIdentifier>{5e415af8-8e7c-4a67-8312-8be730bc0fe2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\14. CSpreadSparkEffect">
+      <UniqueIdentifier>{eabe9608-5dd3-40a8-bf5b-791e18b8078b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\15. CSpreadDeathEffect">
+      <UniqueIdentifier>{6f1577c0-22c5-42ff-a386-2d2aae844bb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\16. CSpreadHitEffect">
+      <UniqueIdentifier>{c2cf7046-9a1a-45f8-8294-b83c34e859a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex">
+      <UniqueIdentifier>{ae1cac8e-618e-42f4-8f7e-35719f76dccf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\01. Charge_Up_Ex">
+      <UniqueIdentifier>{b8a00ba4-0f93-41ee-a757-be201f9b17f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\02. Dust_Ex">
+      <UniqueIdentifier>{11f3fc86-ee71-463a-b8d4-324f2e2dfbba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\02. Peashooter_EX">
+      <UniqueIdentifier>{6708531b-5013-4b95-ad64-976f547a7ecd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\03. Peashot_Ex_DeathEffect">
+      <UniqueIdentifier>{d282fba2-65f8-4043-8628-0933c89ad817}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\03. Spread_EX">
+      <UniqueIdentifier>{e59a6fcf-46a6-4ab1-8b9f-b77c1ce3bc52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\04. Spread_Ex_DeathEffect">
+      <UniqueIdentifier>{4fd25970-b96e-4a00-89d8-e9f9b6cfeec9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level">
+      <UniqueIdentifier>{0e214869-8794-444b-82ec-f396b0b264ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\01. TitleLevel">
+      <UniqueIdentifier>{de562dbf-52f8-4714-a3cd-f8eb2c504f8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\01. TitleLevel\Objects">
+      <UniqueIdentifier>{06a1b97f-0139-4fd0-b59b-256c5cb12204}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel">
+      <UniqueIdentifier>{b740a6dd-094a-4bfe-bef7-412ef2bc8f12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects">
+      <UniqueIdentifier>{60aa3c6f-5187-4ca7-88a7-0dabb9a084a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\00. ColMap">
+      <UniqueIdentifier>{d0bec0be-1a18-4dcc-afc3-39f053fdcc78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\01. Tutorial_Map">
+      <UniqueIdentifier>{657de89e-1672-4a08-92f9-df934018d649}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\02. Target">
+      <UniqueIdentifier>{1012ebf2-dbbb-4c07-823a-55f5ce27070b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead">
+      <UniqueIdentifier>{fe367cac-d050-4541-8247-a743e41f9c78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead\ParryBeadBase">
+      <UniqueIdentifier>{ebe48ac2-2a25-4ac8-9d7e-9f362fc7938d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\04. Door">
+      <UniqueIdentifier>{eabfacd0-5734-4cf2-a5fd-ee4cbec21a8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\02. TutorialLevel\Objects\04. Door\01. TutorialToOverWorld">
+      <UniqueIdentifier>{48c4725c-ad1c-4233-b3a5-9fbd445cd660}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel">
+      <UniqueIdentifier>{0dbf842d-1c1a-43c1-8624-c95a6e254d55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects">
+      <UniqueIdentifier>{ca6fa396-277d-42fb-9f4c-9e56fa35968a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\00. ColMap">
+      <UniqueIdentifier>{3e9c70b2-59ad-40f6-aa33-759a595c1fe5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap">
+      <UniqueIdentifier>{4a3e76fe-13f7-48d8-826a-8d98e77965db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\00. COverWorldMap">
+      <UniqueIdentifier>{06815594-5784-4c55-ac69-b571a91ce5fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\02. OverWorld_Brush_Left">
+      <UniqueIdentifier>{12bad703-afee-4354-ab68-f7d80e82f7e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\01. OverWorld_Brush_Right">
+      <UniqueIdentifier>{7cf4dc64-369e-438b-b9da-3a95baee213b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\02. CupHeadHouse">
+      <UniqueIdentifier>{350466b6-ef03-496e-bc49-ae28d0da5b63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby">
+      <UniqueIdentifier>{38596b87-90f0-4784-93ee-09a203b177a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby\Wave">
+      <UniqueIdentifier>{9de4868e-555b-4db4-8eb8-e08f955eb1a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\04. CTree_Island">
+      <UniqueIdentifier>{cf9073d0-ddf3-4593-ae55-dceda941cbc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\05. CLeftTree">
+      <UniqueIdentifier>{080ee73a-70d0-41c9-b794-2c08053cb0c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\06. Dock">
+      <UniqueIdentifier>{45f2dc9c-a0f0-4e03-800d-5c7dcad35207}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\07. Boat">
+      <UniqueIdentifier>{eac95cd8-3e3e-49bc-934b-9569cc0dc8fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\08. LightHouse">
+      <UniqueIdentifier>{3a55373e-e922-4dff-b394-1a90efecf2c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\09. Bepi">
+      <UniqueIdentifier>{92967cea-f8a0-4703-b798-638127a5cdf7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm">
+      <UniqueIdentifier>{a2ca40a3-f28f-4216-ac0e-31a77e1334f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm\01. UI">
+      <UniqueIdentifier>{50d3d1cb-47f9-47b1-8541-b6a038206b3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm\01. UI\01. WindowsPos">
+      <UniqueIdentifier>{17d24de7-4fcb-4768-b239-85812482ad5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\11. Flag">
+      <UniqueIdentifier>{c332adc4-8494-4895-a3c0-124b3c5c1a99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower">
+      <UniqueIdentifier>{c111b23a-0dc9-48d1-b55e-6b126daf5cf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower\01. UI">
+      <UniqueIdentifier>{1460583e-b28c-40d5-acc7-447599cdd3d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower\01. UI\01. WindowsPos">
+      <UniqueIdentifier>{d6ef96b7-dee9-43a0-a4de-57b56487258b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\99. CBossExplosion">
+      <UniqueIdentifier>{16685c75-35b4-49af-a3f4-489e39f209f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\00. UI">
+      <UniqueIdentifier>{1a42a867-82fa-4079-8223-b676b15975a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel">
+      <UniqueIdentifier>{5d680d99-7d50-456e-9446-ed32a2694f5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\02. Map">
+      <UniqueIdentifier>{91995995-213e-4ba4-8c7f-a567fa00f135}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\03. CloudPlatform">
+      <UniqueIdentifier>{55029824-81c4-4733-beb2-5874e1e4ebea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\04. Boss">
+      <UniqueIdentifier>{24e8e175-b641-45da-a07b-cfbe3a8f5db2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\04. Boss\00. Phase1">
+      <UniqueIdentifier>{773fbbcf-cb10-4d1b-ad8a-8ba2cc0978d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\04. Boss\02. Phase2">
+      <UniqueIdentifier>{4dde58b1-2831-4934-a488-cb1143b359ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\04. Boss\01. Phase1_FSM">
+      <UniqueIdentifier>{97992c30-5829-42ae-a1ab-76f39f6cdc07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\05. Meteo">
+      <UniqueIdentifier>{8b54e53b-e2e8-4ee8-97ee-f64d6b6b2d52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\05. Meteo\00. MeteoEffect">
+      <UniqueIdentifier>{fc1820c7-b4b6-4f50-a9c6-2264921033d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\06. DragonPeashotProjectile">
+      <UniqueIdentifier>{eddfd8a7-51ff-4a86-9f40-996413e0a6f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\07. DragonPeashotProjectile">
+      <UniqueIdentifier>{ad1d5d84-3a07-4565-855d-850ed32827a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\01. ColMap">
+      <UniqueIdentifier>{f0803741-7f71-434b-80bc-e5058f706f65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental">
+      <UniqueIdentifier>{07d24746-4db4-4ef1-8bdc-5491fa7850c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\00. FireLeader">
+      <UniqueIdentifier>{ed695bb7-5d02-44fb-af4e-5ee57d28ed53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\01. FireWorkA">
+      <UniqueIdentifier>{7a7b31fb-8af2-4b64-a1d3-b0458c7e4356}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\02. FireWorkB">
+      <UniqueIdentifier>{7f087ddb-a6a9-4d8d-8b02-23d79e1df358}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\03. FireWorkC">
+      <UniqueIdentifier>{6834b1e4-1d13-42cc-9b1a-bb36e4b47a0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel">
+      <UniqueIdentifier>{e83b0f0a-ddfd-4fb8-824a-b1855a661a1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\01. ColMap">
+      <UniqueIdentifier>{11f284c2-2cf6-41b7-ad52-9d35f165cc5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map">
+      <UniqueIdentifier>{183bde7b-05f5-4864-9763-4bc48c8d46d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map\01. FarmMapBack%28A%29">
+      <UniqueIdentifier>{5ae19e81-459e-4557-8333-e983970f7f92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map\04. FarmMapGround%28D%29">
+      <UniqueIdentifier>{81f286d8-aa02-47da-a95b-97faa1e753d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map\02. FarmMapDirt%28B%29">
+      <UniqueIdentifier>{54fdd0d4-f0d4-4ecf-bf3f-fabc401f3949}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map\03. FarmMapStem%28C%29">
+      <UniqueIdentifier>{4e82422e-10f5-44f1-9e4e-01e751c414c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\02. Map\05. FarmFront%28E%29">
+      <UniqueIdentifier>{520adea7-3726-4064-958a-0c4296dd9612}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss">
+      <UniqueIdentifier>{a728abd4-2541-45ec-8d0b-cb02c7483fce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase">
+      <UniqueIdentifier>{920a1fdb-4e28-41f0-bfd8-e1218995a0ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet">
+      <UniqueIdentifier>{0168d071-3cf9-4df9-b246-8f31ff23073b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\00. BaseBullet">
+      <UniqueIdentifier>{f832daf5-b318-4c19-a74b-fd8612a950be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\01. ParryBullet">
+      <UniqueIdentifier>{6603d79f-3273-4a6a-8462-cb7fc6553090}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase">
+      <UniqueIdentifier>{bb90d2d3-f779-40e4-a8fd-f8db15e3bed8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\01. CryLoopEffect">
+      <UniqueIdentifier>{08578397-36ef-4947-acb4-e9a4f23917ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack">
+      <UniqueIdentifier>{8edc4a70-71e9-4e72-abef-5ca1e5e69104}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\00. Basic">
+      <UniqueIdentifier>{40f8692c-5860-4a73-818b-7f0296e31b2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\01. Parry">
+      <UniqueIdentifier>{f6fbc7c8-6046-4fda-9971-3032aba204fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase">
+      <UniqueIdentifier>{1a858b71-02c9-4f50-89ad-a1a3c9c67451}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\01. Carrot_Attack">
+      <UniqueIdentifier>{2fe6afcc-b5e8-429a-ad36-968b6797c9b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\02. Carrot_Beam">
+      <UniqueIdentifier>{5ab6569d-40ef-4b6e-97f5-5c3bb2bd3e94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\06. EndingLevel">
+      <UniqueIdentifier>{8be63fa7-4f6d-4267-bf29-fcc32a5f34cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Level\06. EndingLevel\00. Book">
+      <UniqueIdentifier>{d33d374a-7a7c-458f-9ca2-b3112ddf8bbe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. ContentManager">
+      <UniqueIdentifier>{51d89080-2be6-4e9e-8098-0cce6d691d0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. ContentManager\00. SceneManager">
+      <UniqueIdentifier>{324b4ba2-a31b-42c2-94cf-b6b5258bc939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. ContentManager\00. SceneManager\CScene_Mgr">
+      <UniqueIdentifier>{8b290160-7adf-4729-abfb-7806b66fc193}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\03. Data">
+      <UniqueIdentifier>{fb5c47e4-1da0-430d-8107-a24f16b777e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\04. ContentShare">
+      <UniqueIdentifier>{0ae5b971-0c9b-4349-b5af-e50446289665}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>01. WinMain</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameManager.h">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Enum.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneManager.h">
+      <Filter>03. GameClientContent\02. ContentManager\00. SceneManager\CScene_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Defines.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_EnumClass.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Macro.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Struct_List.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="CTitleLevel.h">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="CTitleSceneBackground.h">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="CTitleSceneCupHeadAndMugMan.h">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="CTitlePressButton.h">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="CCameraObject.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\099. CupHeadCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="CTutorialLevel.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="CTutorialCollisionMap.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\00. ColMap</Filter>
+    </ClInclude>
+    <ClInclude Include="CTutorialMap.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\01. Tutorial_Map</Filter>
+    </ClInclude>
+    <ClInclude Include="CPeashotDeathEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\01. CPeashotDeathEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CBaseEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\00. Base</Filter>
+    </ClInclude>
+    <ClInclude Include="CTarget.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\02. Target</Filter>
+    </ClInclude>
+    <ClInclude Include="CPeashotSparkEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\02. CPeashotSparkEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryBeadFirst.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryBeadSecond.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryBeadThird.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClInclude>
+    <ClInclude Include="CMoveDust.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\03. CMoveDust</Filter>
+    </ClInclude>
+    <ClInclude Include="CMDHR_Logo.h">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="CJumpDust.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\04. CJumpDust</Filter>
+    </ClInclude>
+    <ClInclude Include="CDashDust.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\05. CDashDust</Filter>
+    </ClInclude>
+    <ClInclude Include="CBossExplosion.h">
+      <Filter>03. GameClientContent\01. Level\99. CBossExplosion</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryBase.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead\ParryBeadBase</Filter>
+    </ClInclude>
+    <ClInclude Include="CDoor.h">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\04. Door\01. TutorialToOverWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\07. CParryEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CCupHead.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\00. CupHeadField</Filter>
+    </ClInclude>
+    <ClInclude Include="CCupHead_OverWorld_Player.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\02. CupHeadOverWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldMap.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\00. COverWorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldMap_Brush_Left.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\02. OverWorld_Brush_Left</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldColMap.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\00. ColMap</Filter>
+    </ClInclude>
+    <ClInclude Include="CCupHeadHouse.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\02. CupHeadHouse</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldMap_Brush_Right.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\01. OverWorld_Brush_Right</Filter>
+    </ClInclude>
+    <ClInclude Include="CRibby.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby</Filter>
+    </ClInclude>
+    <ClInclude Include="CRibbyWave.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby\Wave</Filter>
+    </ClInclude>
+    <ClInclude Include="CTree_Island.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\04. CTree_Island</Filter>
+    </ClInclude>
+    <ClInclude Include="CLeftTree.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\05. CLeftTree</Filter>
+    </ClInclude>
+    <ClInclude Include="CDock.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\06. Dock</Filter>
+    </ClInclude>
+    <ClInclude Include="CBoat.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\07. Boat</Filter>
+    </ClInclude>
+    <ClInclude Include="CLightHouse.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\08. LightHouse</Filter>
+    </ClInclude>
+    <ClInclude Include="CBepi.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\09. Bepi</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarm.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm</Filter>
+    </ClInclude>
+    <ClInclude Include="CTheRootPack.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm\01. UI\01. WindowsPos</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmLevel.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmStageBackMap.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\01. FarmMapBack%28A%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmStageGroundMap.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\04. FarmMapGround%28D%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmMapDirt.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\02. FarmMapDirt%28B%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmMapStem.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\03. FarmMapStem%28C%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmMapFront.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\05. FarmFront%28E%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CFarmLevelCollisionMap.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\01. ColMap</Filter>
+    </ClInclude>
+    <ClInclude Include="CReadyWidget.h">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CPotatoBase.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase</Filter>
+    </ClInclude>
+    <ClInclude Include="CBasePotatoBossAttackBall.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\00. BaseBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CBasePotatoBossParryBall.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\01. ParryBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CCupHeadGameDataBase.h">
+      <Filter>03. GameClientContent\03. Data</Filter>
+    </ClInclude>
+    <ClInclude Include="COnionBase.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase</Filter>
+    </ClInclude>
+    <ClInclude Include="CCryLoopEffect.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\01. CryLoopEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CContentObjectSpawnPoint.h">
+      <Filter>03. GameClientContent\04. ContentShare</Filter>
+    </ClInclude>
+    <ClInclude Include="CCarrotBase.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase</Filter>
+    </ClInclude>
+    <ClInclude Include="CCarrotilleryProjectile.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\01. Carrot_Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="CCarrotBeamProjectile.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\02. Carrot_Beam</Filter>
+    </ClInclude>
+    <ClInclude Include="CKnockOutWidget.h">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CTargetExplosion.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\08. CTargetExplosion</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldFlag.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\11. Flag</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldLevel.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonTower.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower</Filter>
+    </ClInclude>
+    <ClInclude Include="COverWorldMoveDust.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\09. COverWorldMoveDust</Filter>
+    </ClInclude>
+    <ClInclude Include="CTheRootPack_Dragon.h">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower\01. UI\01. WindowsPos</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonLevel.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="COnionTearsProjectile.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\00. Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="COnionTearsParryProjectile.h">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\01. Parry</Filter>
+    </ClInclude>
+    <ClInclude Include="CTearDestroyEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\10. CTearDestroyEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CParryTearDestroyEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\11. CParryTearDestroyEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CCupHeadHitEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\12. CHitEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CPotato_Attck_Parry_Effect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\13. CPotato_Attck_Parry_Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="CPeashooter.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\00. Peashooter</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpread.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\01. Spread</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpreadSparkEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\14. CSpreadSparkEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpreadDeathEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\15. CSpreadDeathEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpreadHitEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\16. CSpreadHitEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CCharge_Up_EX.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\01. Charge_Up_Ex</Filter>
+    </ClInclude>
+    <ClInclude Include="CDust_Ex.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\02. Dust_Ex</Filter>
+    </ClInclude>
+    <ClInclude Include="CPeashooter_EX.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\02. Peashooter_EX</Filter>
+    </ClInclude>
+    <ClInclude Include="CPeashot_Ex_DeathEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\03. Peashot_Ex_DeathEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpread_EX.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\03. Spread_EX</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpread_Ex_DeathEffect.h">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\04. Spread_Ex_DeathEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CBossDragonMap.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\02. Map</Filter>
+    </ClInclude>
+    <ClInclude Include="CCloudPlatform.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\03. CloudPlatform</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonBasePhase1.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\04. Boss\00. Phase1</Filter>
+    </ClInclude>
+    <ClInclude Include="CMeteo.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\05. Meteo</Filter>
+    </ClInclude>
+    <ClInclude Include="CMeteoDustEffect.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\05. Meteo\00. MeteoEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Seed.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonPeashotProjectile.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\06. DragonPeashotProjectile</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonPeashotParryProjectile.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\07. DragonPeashotProjectile</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonBasePhase2.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\04. Boss\02. Phase2</Filter>
+    </ClInclude>
+    <ClInclude Include="CDragonLevelCollisionMap.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\01. ColMap</Filter>
+    </ClInclude>
+    <ClInclude Include="CYouDiedWidget.h">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CEndingLevel.h">
+      <Filter>03. GameClientContent\01. Level\06. EndingLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="CEndingBook.h">
+      <Filter>03. GameClientContent\01. Level\06. EndingLevel\00. Book</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireWorkLeader.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\00. FireLeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireWorkA.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\01. FireWorkA</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireWorkB.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\02. FireWorkB</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireWorkC.h">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\03. FireWorkC</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Client.cpp">
+      <Filter>01. WinMain</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameManager.cpp">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneManager.cpp">
+      <Filter>03. GameClientContent\02. ContentManager\00. SceneManager\CScene_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CTitleLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="CTitleSceneBackground.cpp">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="CTitleSceneCupHeadAndMugMan.cpp">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="CTitlePressButton.cpp">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="CCameraObject.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\099. CupHeadCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="CTutorialLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="CTutorialCollisionMap.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\00. ColMap</Filter>
+    </ClCompile>
+    <ClCompile Include="CTutorialMap.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\01. Tutorial_Map</Filter>
+    </ClCompile>
+    <ClCompile Include="CCameraUpdate.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\099. CupHeadCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="CPeashotDeathEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\01. CPeashotDeathEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CBaseEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\00. Base</Filter>
+    </ClCompile>
+    <ClCompile Include="CTarget.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\02. Target</Filter>
+    </ClCompile>
+    <ClCompile Include="CPeashotSparkEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\02. CPeashotSparkEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryBeadFirst.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryBeadSecond.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryBeadThird.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead</Filter>
+    </ClCompile>
+    <ClCompile Include="CMoveDust.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\03. CMoveDust</Filter>
+    </ClCompile>
+    <ClCompile Include="CMDHR_Logo.cpp">
+      <Filter>03. GameClientContent\01. Level\01. TitleLevel\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="CJumpDust.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\04. CJumpDust</Filter>
+    </ClCompile>
+    <ClCompile Include="CDashDust.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\05. CDashDust</Filter>
+    </ClCompile>
+    <ClCompile Include="CBossExplosion.cpp">
+      <Filter>03. GameClientContent\01. Level\99. CBossExplosion</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryBase.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\03. ParryBead\ParryBeadBase</Filter>
+    </ClCompile>
+    <ClCompile Include="CDoor.cpp">
+      <Filter>03. GameClientContent\01. Level\02. TutorialLevel\Objects\04. Door\01. TutorialToOverWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\07. CParryEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHead.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\00. CupHeadField</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHead_State_Update.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\00. CupHeadField</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHeadCallBack.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\00. CupHeadField</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHead_OverWorld_Player.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\00. CupHead\02. CupHeadOverWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldMap.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\00. COverWorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldMap_Brush_Left.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\02. OverWorld_Brush_Left</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldColMap.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\00. ColMap</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHeadHouse.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\02. CupHeadHouse</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldMap_Brush_Right.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\01. OverWorldMap\01. OverWorld_Brush_Right</Filter>
+    </ClCompile>
+    <ClCompile Include="CRibby.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby</Filter>
+    </ClCompile>
+    <ClCompile Include="CRibbyWave.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\03. CRibby\Wave</Filter>
+    </ClCompile>
+    <ClCompile Include="CTree_Island.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\04. CTree_Island</Filter>
+    </ClCompile>
+    <ClCompile Include="CLeftTree.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\05. CLeftTree</Filter>
+    </ClCompile>
+    <ClCompile Include="CDock.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\06. Dock</Filter>
+    </ClCompile>
+    <ClCompile Include="CBoat.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\07. Boat</Filter>
+    </ClCompile>
+    <ClCompile Include="CLightHouse.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\08. LightHouse</Filter>
+    </ClCompile>
+    <ClCompile Include="CBepi.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\09. Bepi</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarm.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm</Filter>
+    </ClCompile>
+    <ClCompile Include="CTheRootPack.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\10. Farm\01. UI\01. WindowsPos</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmStageBackMap.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\01. FarmMapBack%28A%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmStageGroundMap.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\04. FarmMapGround%28D%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmMapDirt.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\02. FarmMapDirt%28B%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmMapStem.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\03. FarmMapStem%28C%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmMapFront.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\02. Map\05. FarmFront%28E%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CFarmLevelCollisionMap.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\01. ColMap</Filter>
+    </ClCompile>
+    <ClCompile Include="CReadyWidget.cpp">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CPotatoBase.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase</Filter>
+    </ClCompile>
+    <ClCompile Include="CBasePotatoBossAttackBall.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\00. BaseBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CBasePotatoBossParryBall.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\00. PotatoBase\01. AttackBullet\01. ParryBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHeadGameDataBase.cpp">
+      <Filter>03. GameClientContent\03. Data</Filter>
+    </ClCompile>
+    <ClCompile Include="COnionBase.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase</Filter>
+    </ClCompile>
+    <ClCompile Include="CCryLoopEffect.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\01. CryLoopEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CContentObjectSpawnPoint.cpp">
+      <Filter>03. GameClientContent\04. ContentShare</Filter>
+    </ClCompile>
+    <ClCompile Include="CCarrotBase.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase</Filter>
+    </ClCompile>
+    <ClCompile Include="CCarrotilleryProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\01. Carrot_Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="CCarrotBeamProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\02. CarrotBase\02. Carrot_Beam</Filter>
+    </ClCompile>
+    <ClCompile Include="CKnockOutWidget.cpp">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CTargetExplosion.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\08. CTargetExplosion</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldFlag.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\11. Flag</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonTower.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower</Filter>
+    </ClCompile>
+    <ClCompile Include="COverWorldMoveDust.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\09. COverWorldMoveDust</Filter>
+    </ClCompile>
+    <ClCompile Include="CTheRootPack_Dragon.cpp">
+      <Filter>03. GameClientContent\01. Level\03. OverWorldLevel\Objects\12. DragonTower\01. UI\01. WindowsPos</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="COnionTearsProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\00. Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="COnionTearsParryProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\04. FarmLevel\03. Boss\01. OnionBase\02. Onion_Attack\01. Parry</Filter>
+    </ClCompile>
+    <ClCompile Include="CTearDestroyEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\10. CTearDestroyEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CParryTearDestroyEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\11. CParryTearDestroyEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CCupHeadHitEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\12. CHitEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CPotato_Attck_Parry_Effect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\13. CPotato_Attck_Parry_Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="CPeashooter.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\00. Peashooter</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpread.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\01. Spread</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpreadSparkEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\14. CSpreadSparkEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpreadDeathEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\15. CSpreadDeathEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpreadHitEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\16. CSpreadHitEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CCharge_Up_EX.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\01. Charge_Up_Ex</Filter>
+    </ClCompile>
+    <ClCompile Include="CDust_Ex.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\02. Dust_Ex</Filter>
+    </ClCompile>
+    <ClCompile Include="CPeashooter_EX.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\02. Peashooter_EX</Filter>
+    </ClCompile>
+    <ClCompile Include="CPeashot_Ex_DeathEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\03. Peashot_Ex_DeathEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpread_EX.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\01. CupHeadBullet\03. Spread_EX</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpread_Ex_DeathEffect.cpp">
+      <Filter>03. GameClientContent\00. CupHead_Core_Object\02. CupHeadEffects\99. Effect_Ex\04. Spread_Ex_DeathEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CBossDragonMap.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\02. Map</Filter>
+    </ClCompile>
+    <ClCompile Include="CCloudPlatform.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\03. CloudPlatform</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonBasePhase1.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\04. Boss\00. Phase1</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonBasePhase1_State_Update.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\04. Boss\01. Phase1_FSM</Filter>
+    </ClCompile>
+    <ClCompile Include="CMeteo.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\05. Meteo</Filter>
+    </ClCompile>
+    <ClCompile Include="CMeteoDustEffect.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\05. Meteo\00. MeteoEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonPeashotProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\06. DragonPeashotProjectile</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonPeashotParryProjectile.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\07. DragonPeashotProjectile</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonBasePhase2.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\04. Boss\02. Phase2</Filter>
+    </ClCompile>
+    <ClCompile Include="CDragonLevelCollisionMap.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\01. ColMap</Filter>
+    </ClCompile>
+    <ClCompile Include="CYouDiedWidget.cpp">
+      <Filter>03. GameClientContent\01. Level\00. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CEndingLevel.cpp">
+      <Filter>03. GameClientContent\01. Level\06. EndingLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="CEndingBook.cpp">
+      <Filter>03. GameClientContent\01. Level\06. EndingLevel\00. Book</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireWorkLeader.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\00. FireLeader</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireWorkA.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\01. FireWorkA</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireWorkB.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\02. FireWorkB</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireWorkC.cpp">
+      <Filter>03. GameClientContent\01. Level\05. DragonLevel\08. Fire_Elemental\03. FireWorkC</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Client_Seed.inl">
+      <Filter>97. Defines</Filter>
+    </None>
+  </ItemGroup>
+</Project>

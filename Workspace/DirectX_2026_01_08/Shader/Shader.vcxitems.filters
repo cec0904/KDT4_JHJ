@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="01. Share">
+      <UniqueIdentifier>{9df4edb0-42e4-47c3-99a7-e0dabc129cd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Mesh">
+      <UniqueIdentifier>{3c099a4b-8f00-4fdc-a7e7-1ddda03fa659}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="$(MSBuildThisFileDirectory)Share.hlsli">
+      <Filter>01. Share</Filter>
+    </FxCompile>
+    <FxCompile Include="$(MSBuildThisFileDirectory)ColorMesh.hlsl">
+      <Filter>02. Mesh</Filter>
+    </FxCompile>
+    <FxCompile Include="$(MSBuildThisFileDirectory)Mesh.hlsl">
+      <Filter>02. Mesh</Filter>
+    </FxCompile>
+    <FxCompile Include="$(MSBuildThisFileDirectory)Sprite.hlsl">
+      <Filter>02. Mesh</Filter>
+    </FxCompile>
+    <FxCompile Include="$(MSBuildThisFileDirectory)UI.hlsl">
+      <Filter>02. Mesh</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>

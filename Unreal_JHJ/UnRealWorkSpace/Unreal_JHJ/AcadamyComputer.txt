@@ -1,0 +1,10 @@
+CPU : AMD Ryzen 5 7500F 6-Core Processor
+
+MainBoard : ASROCK B650M PG Lightning
+
+Memory : 32GBytes -> 16GBytes X 2 (DDR5) (Samsung) -> 64GBytes
+
+Graphics : NVIDIA GeForce RTX 4060 (8GB) -> (16GB)
+
+SSD : 디스크(E) 1TB [ CT1000P3PSSD8 ]
+SSD : 디스크(C) 1TB [ CT1000P3PSSD8 ]

@@ -1,0 +1,99 @@
+#pragma once
+#include <Engine/CSceneObject.h>
+
+// 1309.85 799.10
+
+BEGIN(Engine)
+class CAnimation2D;
+class CSpriteComponent;
+class CColliderOBB2D;
+END
+
+BEGIN(Client)
+class CDragonTower : public CSceneObject
+{
+	friend class CScene;
+
+public:
+	CDragonTower();
+	CDragonTower(const CDragonTower& Prototype);
+	CDragonTower(CDragonTower&& Prototype) noexcept;
+	virtual ~CDragonTower();
+
+protected:
+	Engine::CSharedPtr<Engine::CSpriteComponent> mSprite;
+	Engine::CSharedPtr<Engine::CColliderSphere2D> mColliderBody;
+	Engine::CSharedPtr<Engine::CColliderSphere2D> mActiveBody;
+
+protected:
+	CAnimation2D* mAnimation = nullptr;
+
+
+public:
+	bool mbIsPopUpActive = false;
+	bool mbWillCheageScene = false;
+
+public:
+	// Getter
+	const bool& GetIsPopUpActive() const
+	{
+		return mbIsPopUpActive;
+	}
+
+	// Setter
+	void SetIsPopUpActive(const bool& _Active)
+	{
+		mbIsPopUpActive = _Active;
+	}
+
+	const bool& GetWillChangeScene()
+	{
+		return mbWillCheageScene;
+	}
+
+	void SetWillChangeScene(const bool& _Active)
+	{
+		mbWillCheageScene = _Active;
+	}
+
+public:
+	// Getter
+	const bool& GetIsKeyInputActive() const
+	{
+		return CFarmKeyInputActive;
+	}
+
+	// Setter
+	void SetIsKeyInputActive(const bool& _Active)
+	{
+		CFarmKeyInputActive = _Active;
+	}
+
+protected:
+	bool CFarmKeyInputActive = false;
+
+protected:
+
+public:
+	virtual BOOL Init() override;
+	virtual BOOL Init(const char* FileName) override;
+	virtual HRESULT PreUpdate(FLOAT DeltaTime) override;
+	virtual HRESULT Update(FLOAT DeltaTime) override;
+	virtual HRESULT PostUpdate(FLOAT DeltaTime) override;
+	virtual HRESULT Collision(FLOAT DeltaTime) override;
+	virtual HRESULT PreRender(FLOAT DeltaTime) override;
+	virtual HRESULT Render(FLOAT DeltaTime) override;
+	virtual HRESULT PostRender(FLOAT DeltaTime) override;
+
+	virtual CDragonTower* Clone();
+
+public:
+	virtual HRESULT SceneDebugRender(FLOAT DeltaTime) override;
+
+	// 충돌 바인드
+protected:
+	void DragonTowerActiveBodyCollisionBegin(const Engine::FVector3D& HitPoint, Engine::CColliderBase* Dest);
+	void DragonTowerActiveBodyCollisionOverLap(const Engine::FVector3D& HitPoint, Engine::CColliderBase* Dest);
+	void DragonTowerActiveBodyCollisionEnd(Engine::CColliderBase* Dest);
+};
+END

@@ -1,0 +1,36 @@
+Revision: 191
+Author: 20250901
+Date: 2025년 11월 17일 월요일 오전 10:01:58
+Message:
+20251117 점충돌
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.h (O)
+
+Revision: 192
+Author: 20250901
+Date: 2025년 11월 17일 월요일 오전 11:10:12
+Message:
+직선 과 직선 충돌, 직선과 사각형 충돌
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderLine2D.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+
+Revision: 193
+Author: 20250901
+Date: 2025년 11월 17일 월요일 오후 3:26:17
+Message:
+충돌 끝!!! 원 과 선
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderAABB2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderLine2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderOBB2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderSphere2D.cpp (O)
+
+
+
+
+

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="002_Vector.cpp">
+      <Filter>01. Main</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>02. PreCompileHeader</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>02. PreCompileHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="CVector.h">
+      <Filter>03. Template</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="01. Main">
+      <UniqueIdentifier>{ca3ce3bd-23a3-47a5-9231-94784a8ab3be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. PreCompileHeader">
+      <UniqueIdentifier>{153dbb15-7adb-49a0-85fa-788b0917b702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Template">
+      <UniqueIdentifier>{97c991ba-a9fc-417d-88ad-dba7983d752d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

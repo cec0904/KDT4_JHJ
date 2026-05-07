@@ -1,0 +1,63 @@
+Revision: 232
+Author: 20250901
+Date: 2025년 12월 1일 월요일 오전 10:57:34
+Message:
+버튼 화면 출력.
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Texture/Start.png (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Sprite.fx (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/UI.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/TransformCBuffer.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/UICBuffer.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/UICBuffer.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/UIShader.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/UIShader.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+
+Revision: 234
+Author: 20250901
+Date: 2025년 12월 1일 월요일 오후 3:06:24
+Message:
+버튼 완성!
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderLine2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Input.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Input.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneCollision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneCollision.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+
+
+
+26년 1월 5일까지
+

@@ -1,0 +1,71 @@
+Revision: 209
+Author: 20250901
+Date: 2025년 11월 24일 월요일 오전 11:21:43
+Message:
+20251124 Y소팅. 랜더링 Render/RenderManager 해주는걸로 변경
+
+총알 몬스터 SpriteComponent로 변경해보기 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderBase.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Share/Object.h (O)
+
+
+Revision: 210
+Author: 20250901
+Date: 2025년 11월 24일 월요일 오후 4:03:17
+Message:
+애니메이션 데이터 구조 만들기.
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DData.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DData.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.h (O)
+
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.h (O)
+
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/BulletObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/BulletObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/GunnerMonster.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)

@@ -1,0 +1,65 @@
+Revision: 200
+Author: 20250901
+Date: 2025년 11월 20일 목요일 오전 10:37:09
+Message:
+수정사항
+SceneAseetManager -> assrot가 아니가 Find해서 찾아와서 등록한다. 
+CMaterialCBuffer::CMaterialCBuffer() 에서 Data 초기화 
+
+텍스쳐 전용 쉐이더 만들어서 등록 
+기본 머티리얼 지정
+등록한 쉐이더랑 머티리얼로 출력.
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Texture/BonoBono.png (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Mesh.cso (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Mesh.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/Mesh.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/MaterialCBuffer.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/StaticMeshShader.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/StaticMeshShader.h (O)
+
+Revision: 201
+Author: 20250901
+Date: 2025년 11월 20일 목요일 오전 10:42:58
+Message:
+텍스쳐 삭제안해줘서 메모리 릭 수정.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/main.cpp
+
+Revision: 202
+Author: 20250901
+Date: 2025년 11월 20일 목요일 오후 4:41:27
+Message:
+블랜드 스테이트 
+알파블랜드 만들어봤다.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/BlendState.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/BlendState.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderState.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderState.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.h (O)
+

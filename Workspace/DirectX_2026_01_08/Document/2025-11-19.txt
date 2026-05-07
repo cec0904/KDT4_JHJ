@@ -1,0 +1,61 @@
+Revision: 197
+Author: 20250901
+Date: 2025년 11월 19일 수요일 오전 11:20:39
+Message:
+20251119
+머티리얼 매니저 틀 만들어 주기
+머티리얼클래스 픽셀쉐이더 들고있을수 있게 작업
+텍스쳐 정보 들고있을수있게 작업.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.h (O)
+
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.h (O)
+
+Revision: 198
+Author: 20250901
+Date: 2025년 11월 19일 수요일 오후 2:41:12
+Message:
+머티리얼 상수버퍼 생성 및 샘플럿 생성.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/ColorMesh.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Share.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/MaterialCBuffer.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/MaterialCBuffer.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+
+Revision: 199
+Author: 20250901
+Date: 2025년 11월 19일 수요일 오후 4:49:26
+Message:
+머티리얼 출력준비
+StaticMeshComponent
+MeshComponent 
+Render 에 머티리얼 유무에 따라서 출력할 쉐이더랑 상수버퍼 셋팅해주기
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Share.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/Material.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/Mesh.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/Mesh.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MeshComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+

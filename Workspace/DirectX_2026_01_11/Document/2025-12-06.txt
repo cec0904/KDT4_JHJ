@@ -1,0 +1,90 @@
+Revision: 238
+Author: 20250901
+Date: 2025년 12월 4일 목요일 오전 11:45:44
+Message:
+20251204 이미지 위젯 만들기. 타이틀메뉴 만들기
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Texture/Back.png (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Texture/Title.png (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Image.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Image.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/StartWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+
+
+Revision: 239
+Author: 20250901
+Date: 2025년 12월 4일 목요일 오후 1:54:44
+Message:
+이미지 위젯 애니메이션 적용하기 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Image.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/StartWidget.cpp(O)
+
+Revision: 240
+Author: 20250901
+Date: 2025년 12월 4일 목요일 오후 2:34:05
+Message:
+몬스터 FSM
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+
+
+
+Revision: 241
+Author: 20250901
+Date: 2025년 12월 4일 목요일 오후 5:28:40
+Message:
+위젯 컴포넌트
+
+//사용할 위젯 생성 
+CHeadInfo* Widget = mScene->GetUIManager()->CreateWidget<CHeadInfo>("HeadInfo");
+//사용할 위젯 컴포넌트 생성
+mWidgetCoponent = CreateComponent<CWidgetComponent>();
+//위젯 컴포넌트에 위젯 할당 
+mWidgetCoponent->SetWidget(Widget);
+//컴포넌트 등록 
+mRoot->AddChild(mWidgetCoponent);
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/WidgetComponent.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/WidgetComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Image.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Image.h  (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/TextBlock.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/TextBlock.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/HeadInfo.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/HeadInfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/WindowWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/WindowWidget.h  (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+

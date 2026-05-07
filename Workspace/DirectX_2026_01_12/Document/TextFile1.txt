@@ -1,0 +1,85 @@
+#ifdef _DEBUG
+    //크기, 회전, 위치
+    FMatrix matScale;
+    FMatrix matRotation;
+    FMatrix matTranslate;
+    FMatrix matWorld;
+
+    const FVector3D size(mBoxSize.x, mBoxSize.y, 1.f);
+    const FVector3D center(
+        (mAABB.Min.x + mAABB.Max.x) * 0.5f,
+        (mAABB.Min.y + mAABB.Max.y) * 0.5f,
+        0.f);
+
+    matScale.Scaling(size);
+    matRotation.Identity();
+    // 라디안 기준 가정
+    matRotation.RotationZ(m_WorldRotation.z);
+    matTranslate.Translation(center);
+
+    // S * R * T
+    matWorld = matScale * matRotation * matTranslate;
+
+    ...
+#endif
+
+
+#ifdef _DEBUG
+	if (mCollisionDebug == true)
+	{
+		//크기, 위치
+		FMatrix matScale;
+		FMatrix matTranslate;
+		FMatrix matRotation;
+		FMatrix  matWorld;
+
+		const FVector3D size(mBoxSize.x, mBoxSize.y, 1.f);
+		const FVector3D center(
+			(mAABB.Min.x + mAABB.Max.x) * 0.5f,
+			(mAABB.Min.y + mAABB.Max.y) * 0.5f,
+			0.f);
+
+
+		matScale.Scaling(size);
+		matRotation.Identity();
+
+		// 월드 좌표 같이 돌리기
+		matRotation.RotationZ(m_WorldRotation.z);
+		matTranslate.Translation(center);
+
+		// 월드 : 크기  * 회전 *  이동
+		matWorld = matScale * matRotation * matTranslate;
+
+
+		FMatrix matView;
+		FMatrix matProj;
+
+		matView = mScene->GetCameraManager()->GetViewMatrix();
+		matProj = mScene->GetCameraManager()->GetProjMatrix();
+
+		mTransformCBuffer->SetWorldMatrix(matWorld);
+		mTransformCBuffer->SetViewMatrix(matView);
+		mTransformCBuffer->SetProjMatrix(matProj);
+
+
+		mCBuffer->UpdateBuffer();
+		mTransformCBuffer->UpdateBuffer();
+
+		if (mCollision == true)
+		{
+			mCBuffer->SetColor(1.0f, 0.0f, 0.0f, 1.0f);
+		}
+
+		if (mCollision == false)
+		{
+			mCBuffer->SetColor(0.0f, 1.0f, 0.0f, 1.0f);
+		}
+
+
+		mShader->SetShader();
+
+		mMesh->Render();
+
+		mCollision = false;
+	}
+#endif // _DEBUG

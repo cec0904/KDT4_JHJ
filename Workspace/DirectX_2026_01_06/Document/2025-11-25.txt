@@ -1,0 +1,75 @@
+Revision: 212
+Author: 20250901
+Date: 2025년 11월 25일 화요일 오전 11:37:07
+Message:
+20251125 
+SceneAssetManager -> Texture 생성, 셋팅 만들어주기.
+
+Animation2D 기본 함수 구현 완료 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2DSequence.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Revision: 214
+Author: 20250901
+Date: 2025년 11월 25일 화요일 오후 4:15:07
+Message:
+상수버퍼셋팅
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/ColorMesh.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Share.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Sprite.fx (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2DSequence.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/Animation2DCBuffer.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/Animation2DCBuffer.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Revision: 216
+Author: 20250901
+Date: 2025년 11월 25일 화요일 오후 5:46:21
+Message:
+SpriteComponent 반전기능 추가.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Share.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Sprite.fx (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/Animation2DCBuffer.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/Animation2DCBuffer.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+

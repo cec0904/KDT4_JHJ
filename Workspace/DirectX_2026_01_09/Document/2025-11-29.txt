@@ -1,0 +1,153 @@
+(1). 수업 진도 따라가기 ( )
+(2). 함수 포인터 원래대로 바꾸기 ( )
+
+(3). 코드 정리하기 ( )
+
+
+Revision: 227
+Author: 20250901
+Date: 2025년 11월 28일 금요일 오전 10:02:48
+Message:
+20251128 마우스 좌표값 구하기 
+
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Input.cpp(O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Input.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/CameraManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/CameraManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+
+Revision: 228
+Author: 20250901
+Date: 2025년 11월 28일 금요일 오전 11:34:20
+Message:
+뎁스 스텐실 스테이트 만들기.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/DepthStencilState.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/DepthStencilState.h (O)
+
+
+Revision: 229
+Author: 20250901
+Date: 2025년 11월 28일 금요일 오후 2:57:52
+Message:
+UserWidget
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/WindowWidget.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/WindowWidget.h (O)
+
+Revision: 230
+Author: 20250901
+Date: 2025년 11월 28일 금요일 오후 3:56:04
+Message:
+게임시작
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/main.cpp (＠)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.h (＠)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.h (＠)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.h (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MovementComponent.cpp (＠)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/CameraComponent.cpp (＠) 
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/GunnerMonster.cpp (＠)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp (＠)
+
+Revision: 231
+Author: 20250901
+Date: 2025년 11월 28일 금요일 오후 5:30:13
+Message:
+UI 랜더시점 잡아주기
+EndFrame 새로운 시점 잡아주기 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/KDT4Framework_Debug.exe
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/main.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/Component.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/Component.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MovementComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MovementComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/RotationComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/RotationComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/CameraComponent.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/GunnerMonster.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/UserWidget.h (O)
+
+
+
+

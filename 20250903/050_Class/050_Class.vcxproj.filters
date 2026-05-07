@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="050_Class.cpp">
+      <Filter>099. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>099. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="CPerson.cpp">
+      <Filter>00. Objects\00. CPerson</Filter>
+    </ClCompile>
+    <ClCompile Include="CInfo.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="099. Default">
+      <UniqueIdentifier>{9d790c9c-10b4-49cd-b8a1-b275212da9cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. Objects">
+      <UniqueIdentifier>{5206ec80-bf86-4921-b610-7a062274c024}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. Objects\00. CPerson">
+      <UniqueIdentifier>{d8064e34-0b84-4fa6-b42a-3a1199e2b702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. Objects\01. CInfo">
+      <UniqueIdentifier>{131d60a6-ad63-4411-bff8-d3403717dc9f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>099. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="CPerson.h">
+      <Filter>00. Objects\00. CPerson</Filter>
+    </ClInclude>
+    <ClInclude Include="CInfo.h" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,54 @@
+Revision: 235
+Author: 20250901
+Date: 2025년 12월 2일 화요일 오후 4:39:06
+Message:
+20251202 폰트 불러오기, 텍스트블록 위젯 추가.
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Font (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Font/WantedSans-ExtraBold.otf (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Font/WantedSans-Regular.otf (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/KDT4Framework_Debug.exe (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Log/[2025_12_1 10_57_52_535].txt (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Log/[2025_12_1 14_59_55_110].txt (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DData.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/Font.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/Font.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontCollection.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontCollection.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/CollisionQuadTree.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/TextBlock.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/TextBlock.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/MainWidget.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+

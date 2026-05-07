@@ -1,0 +1,15 @@
+Revision: 189
+Author: 20250901
+Date: 2025년 11월 11일 화요일 오후 1:52:18
+Message:
+SceneObject 삭제될때 컴포넌트들 순회하면서 OwnerObject 지워주기
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderBase.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderBase.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/Component.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/Component.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/StaticMeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.cpp (O)
+

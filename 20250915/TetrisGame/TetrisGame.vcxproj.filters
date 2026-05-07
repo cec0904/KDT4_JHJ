@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="TetrisGame.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainGame.cpp">
+      <Filter>01. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainConsoleWindow.cpp">
+      <Filter>00. MainConsoleWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameMap.cpp">
+      <Filter>02. Objects\00. CMap</Filter>
+    </ClCompile>
+    <ClCompile Include="CKeyMgr.cpp">
+      <Filter>03. Manager\00. KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CConsoleMgr.cpp">
+      <Filter>03. Manager\01. ConsoleMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CTime.cpp">
+      <Filter>03. Manager\02. Time</Filter>
+    </ClCompile>
+    <ClCompile Include="CBlock.cpp">
+      <Filter>02. Objects\01. Block</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{965db9b0-d3d8-4851-9371-9c89035023df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. Define">
+      <UniqueIdentifier>{c7d42277-60dd-442a-82f4-668f44e6c158}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. MainGame">
+      <UniqueIdentifier>{31673bee-9efe-45b0-9793-158d2107c31a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00. MainConsoleWindow">
+      <UniqueIdentifier>{250d0c2d-bed0-4915-90ac-8aa34d310d93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects">
+      <UniqueIdentifier>{3c86ee03-cf48-4da4-ac12-a631ef57e522}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Manager">
+      <UniqueIdentifier>{be8a4adf-350f-4da1-a80e-27503f1d2deb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects\00. CMap">
+      <UniqueIdentifier>{982e9a22-c14a-4be1-adb6-8a5fb16f16e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Manager\00. KeyMgr">
+      <UniqueIdentifier>{856fc153-89cd-49d7-bccf-c946482dac8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Manager\01. ConsoleMgr">
+      <UniqueIdentifier>{d01073cc-1303-4065-a497-c6f2178ab2fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Manager\02. Time">
+      <UniqueIdentifier>{e172a3a9-7e4d-45eb-a874-4b500f3dad59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Objects\01. Block">
+      <UniqueIdentifier>{c087e6b0-b46c-4094-8224-65a2db7b441a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainGame.h">
+      <Filter>01. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainConsoleWindow.h">
+      <Filter>00. MainConsoleWindow</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Enum.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="MacroHeader.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameMap.h">
+      <Filter>02. Objects\00. CMap</Filter>
+    </ClInclude>
+    <ClInclude Include="CKeyMgr.h">
+      <Filter>03. Manager\00. KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CConsoleMgr.h">
+      <Filter>03. Manager\01. ConsoleMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CTime.h">
+      <Filter>03. Manager\02. Time</Filter>
+    </ClInclude>
+    <ClInclude Include="CBlock.h">
+      <Filter>02. Objects\01. Block</Filter>
+    </ClInclude>
+    <ClInclude Include="Struct.h">
+      <Filter>98. Define</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

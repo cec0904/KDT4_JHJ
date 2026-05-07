@@ -1,0 +1,10 @@
+
+struct PS_Output_Single
+{
+    //자료형 변수명 : 시멘틱
+    // SV  시스템 벨류 (시스템에서 자동으로 넣어주는 값)
+    // SV_TARGET을 하면 뒤에 0이 생략 된다. 숫자는 레지스터 넘버이다. 
+    // SV_TARGET0 
+    // 시멘틱을 통해서 내가 원하는 레지스터에 등록할 수 있다.
+    float4 Color : SV_TARGET;
+};

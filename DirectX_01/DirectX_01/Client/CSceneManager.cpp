@@ -1,0 +1,73 @@
+#include "pch.h"
+#include "CSceneManager.h"
+#include <Engine/CScene.h>
+#include "CSceneMain.h"
+
+USINGNAMESPACE(Client)
+
+IMPLEMENT_SINGLETON(CSceneManager)
+
+CSceneManager::CSceneManager()
+{
+
+}
+
+CSceneManager::~CSceneManager()
+{
+	SAFE_DELETE(mCurrentScene);
+}
+
+HRESULT CSceneManager::Initialize()
+{
+	mCurrentScene = CreateScene<CSceneMain>();
+
+	if (mCurrentScene == nullptr)
+	{
+		return E_FAIL;
+	}
+
+
+	OutputDebugStringW(L"----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- \r ");
+	OutputDebugStringW(L"                                                                    Scene Manager Init() Sucess! \r ");
+	OutputDebugStringW(L"----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- \r ");
+	return S_OK;
+}
+
+HRESULT CSceneManager::Input(float DeltaTime)
+{
+	mCurrentScene->Input(DeltaTime);
+
+	return S_OK;
+}
+
+HRESULT CSceneManager::Update(float DeltaTime)
+{
+	mCurrentScene->PreUpdate(DeltaTime);
+
+	mCurrentScene->Update(DeltaTime);
+
+	mCurrentScene->PostUpdate(DeltaTime);
+
+	return S_OK;
+}
+
+HRESULT CSceneManager::Collision(float DeltaTime)
+{
+	mCurrentScene->Collision(DeltaTime);
+
+	return S_OK;
+}
+
+HRESULT CSceneManager::Render(float DeltaTime)
+{
+	mCurrentScene->PreRender(DeltaTime);
+
+	mCurrentScene->Render(DeltaTime);
+
+	mCurrentScene->PostRender(DeltaTime);
+
+
+	return S_OK;
+}
+
+

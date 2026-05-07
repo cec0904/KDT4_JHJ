@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{7fbc7e78-0b9b-4e79-b6df-469b54957460}</ProjectGuid>
+    <RootNamespace>Client</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+    <Import Project="..\Shader\Shader.vcxitems" Label="Shared" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>../Bin/</OutDir>
+    <IntDir>../Client_Intermediate/</IntDir>
+    <TargetName>$(ProjectName)_d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>../Bin/</OutDir>
+    <IntDir>../Client_Intermediate/</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>../;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>../;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="CBasePotatoBossAttackBall.h" />
+    <ClInclude Include="CBaseEffect.h" />
+    <ClInclude Include="CBasePotatoBossParryBall.h" />
+    <ClInclude Include="CBepi.h" />
+    <ClInclude Include="CBoat.h" />
+    <ClInclude Include="CBossDragonMap.h" />
+    <ClInclude Include="CBossExplosion.h" />
+    <ClInclude Include="CCarrotBase.h" />
+    <ClInclude Include="CCarrotBeamProjectile.h" />
+    <ClInclude Include="CCarrotilleryProjectile.h" />
+    <ClInclude Include="CCharge_Up_EX.h" />
+    <ClInclude Include="CCloudPlatform.h" />
+    <ClInclude Include="CContentObjectSpawnPoint.h">
+      <SubType>
+      </SubType>
+    </ClInclude>
+    <ClInclude Include="CCryLoopEffect.h" />
+    <ClInclude Include="CCupHeadGameDataBase.h">
+      <SubType>
+      </SubType>
+    </ClInclude>
+    <ClInclude Include="CCupHeadHitEffect.h" />
+    <ClInclude Include="CCupHeadHouse.h" />
+    <ClInclude Include="CCupHead_OverWorld_Player.h" />
+    <ClInclude Include="CDashDust.h" />
+    <ClInclude Include="CDock.h" />
+    <ClInclude Include="CDoor.h" />
+    <ClInclude Include="CDragonBasePhase1.h" />
+    <ClInclude Include="CDragonBasePhase2.h" />
+    <ClInclude Include="CDragonLevel.h" />
+    <ClInclude Include="CDragonLevelCollisionMap.h" />
+    <ClInclude Include="CDragonPeashotParryProjectile.h" />
+    <ClInclude Include="CDragonPeashotProjectile.h" />
+    <ClInclude Include="CDragonTower.h" />
+    <ClInclude Include="CDust_Ex.h" />
+    <ClInclude Include="CEndingBook.h" />
+    <ClInclude Include="CEndingLevel.h" />
+    <ClInclude Include="CFarm.h" />
+    <ClInclude Include="CFarmLevel.h" />
+    <ClInclude Include="CFarmLevelCollisionMap.h" />
+    <ClInclude Include="CFarmMapDirt.h" />
+    <ClInclude Include="CFarmMapFront.h" />
+    <ClInclude Include="CFarmMapStem.h" />
+    <ClInclude Include="CFarmStageBackMap.h" />
+    <ClInclude Include="CFarmStageGroundMap.h" />
+    <ClInclude Include="CFireWorkA.h" />
+    <ClInclude Include="CFireWorkB.h" />
+    <ClInclude Include="CFireWorkC.h" />
+    <ClInclude Include="CFireWorkLeader.h" />
+    <ClInclude Include="CJumpDust.h" />
+    <ClInclude Include="CKnockOutWidget.h" />
+    <ClInclude Include="CLeftTree.h" />
+    <ClInclude Include="Client_Seed.h" />
+    <ClInclude Include="CLightHouse.h" />
+    <ClInclude Include="CMDHR_Logo.h" />
+    <ClInclude Include="CMeteo.h" />
+    <ClInclude Include="CMeteoDustEffect.h" />
+    <ClInclude Include="CMoveDust.h" />
+    <ClInclude Include="COnionBase.h" />
+    <ClInclude Include="COnionTearsParryProjectile.h" />
+    <ClInclude Include="COnionTearsProjectile.h" />
+    <ClInclude Include="COverWorldColMap.h" />
+    <ClInclude Include="COverWorldFlag.h" />
+    <ClInclude Include="COverWorldMap.h" />
+    <ClInclude Include="COverWorldLevel.h" />
+    <ClInclude Include="COverWorldMap_Brush_Left.h" />
+    <ClInclude Include="COverWorldMap_Brush_Right.h" />
+    <ClInclude Include="COverWorldMoveDust.h" />
+    <ClInclude Include="CParryBase.h" />
+    <ClInclude Include="CParryBeadFirst.h" />
+    <ClInclude Include="CParryBeadSecond.h" />
+    <ClInclude Include="CParryBeadThird.h" />
+    <ClInclude Include="CParryEffect.h" />
+    <ClInclude Include="CParryTearDestroyEffect.h" />
+    <ClInclude Include="CPeashooter.h" />
+    <ClInclude Include="CBulletObject.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CCameraObject.h" />
+    <ClInclude Include="CCupHead.h" />
+    <ClInclude Include="CGunnerMonster.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CGameManager.h" />
+    <ClInclude Include="CMainWidget.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CNearingMonster.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CGravityBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CKnockbackBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Client.h" />
+    <ClInclude Include="Client_Defines.h" />
+    <ClInclude Include="Client_Enum.h" />
+    <ClInclude Include="Client_EnumClass.h" />
+    <ClInclude Include="Client_Macro.h" />
+    <ClInclude Include="Client_Struct_List.h" />
+    <ClInclude Include="CMonsterObject.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CPeashooter_EX.h" />
+    <ClInclude Include="CPeashotDeathEffect.h" />
+    <ClInclude Include="CPeashotSparkEffect.h" />
+    <ClInclude Include="CPeashot_Ex_DeathEffect.h" />
+    <ClInclude Include="CPenetratingBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CPlayerObject.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CPotatoBase.h" />
+    <ClInclude Include="CPotato_Attck_Parry_Effect.h" />
+    <ClInclude Include="CReadyWidget.h" />
+    <ClInclude Include="CRibby.h" />
+    <ClInclude Include="CRibbyWave.h" />
+    <ClInclude Include="CSceneMain.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CSceneManager.h" />
+    <ClInclude Include="CSceneStart.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CSpread.h" />
+    <ClInclude Include="CSpreadDeathEffect.h" />
+    <ClInclude Include="CSpreadHitEffect.h" />
+    <ClInclude Include="CSpreadSparkEffect.h" />
+    <ClInclude Include="CSpread_EX.h" />
+    <ClInclude Include="CSpread_Ex_DeathEffect.h" />
+    <ClInclude Include="CSpriteEffect.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CStartWidget.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CSustainedDamageBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CTalonBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CTarget.h" />
+    <ClInclude Include="CTargetExplosion.h" />
+    <ClInclude Include="CTearDestroyEffect.h" />
+    <ClInclude Include="CTheRootPack.h" />
+    <ClInclude Include="CTheRootPack_Dragon.h" />
+    <ClInclude Include="CTitleLevel.h" />
+    <ClInclude Include="CTitlePressButton.h" />
+    <ClInclude Include="CTitleSceneBackground.h" />
+    <ClInclude Include="CTitleSceneCupHeadAndMugMan.h" />
+    <ClInclude Include="CTornadoBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CTeacherGravityBullet.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="CTutorialCollisionMap.h" />
+    <ClInclude Include="CTutorialLevel.h" />
+    <ClInclude Include="CTutorialMap.h" />
+    <ClInclude Include="CYouDiedWidget.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="CTree_Island.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CBasePotatoBossAttackBall.cpp" />
+    <ClCompile Include="CBaseEffect.cpp" />
+    <ClCompile Include="CBasePotatoBossParryBall.cpp" />
+    <ClCompile Include="CBepi.cpp" />
+    <ClCompile Include="CBoat.cpp" />
+    <ClCompile Include="CBossDragonMap.cpp" />
+    <ClCompile Include="CBossExplosion.cpp" />
+    <ClCompile Include="CCarrotBase.cpp" />
+    <ClCompile Include="CCarrotBeamProjectile.cpp" />
+    <ClCompile Include="CCarrotilleryProjectile.cpp" />
+    <ClCompile Include="CCharge_Up_EX.cpp" />
+    <ClCompile Include="CCloudPlatform.cpp" />
+    <ClCompile Include="CContentObjectSpawnPoint.cpp">
+      <SubType>
+      </SubType>
+    </ClCompile>
+    <ClCompile Include="CCryLoopEffect.cpp" />
+    <ClCompile Include="CCupHeadCallBack.cpp" />
+    <ClCompile Include="CCupHeadGameDataBase.cpp">
+      <SubType>
+      </SubType>
+    </ClCompile>
+    <ClCompile Include="CCupHeadHitEffect.cpp" />
+    <ClCompile Include="CCupHeadHouse.cpp" />
+    <ClCompile Include="CCupHead_OverWorld_Player.cpp" />
+    <ClCompile Include="CDashDust.cpp" />
+    <ClCompile Include="CDock.cpp" />
+    <ClCompile Include="CDoor.cpp" />
+    <ClCompile Include="CDragonBasePhase1.cpp" />
+    <ClCompile Include="CDragonBasePhase1_State_Update.cpp" />
+    <ClCompile Include="CDragonBasePhase2.cpp" />
+    <ClCompile Include="CDragonLevel.cpp" />
+    <ClCompile Include="CDragonLevelCollisionMap.cpp" />
+    <ClCompile Include="CDragonPeashotParryProjectile.cpp" />
+    <ClCompile Include="CDragonPeashotProjectile.cpp" />
+    <ClCompile Include="CDragonTower.cpp" />
+    <ClCompile Include="CDust_Ex.cpp" />
+    <ClCompile Include="CEndingBook.cpp" />
+    <ClCompile Include="CEndingLevel.cpp" />
+    <ClCompile Include="CFarm.cpp" />
+    <ClCompile Include="CFarmLevel.cpp" />
+    <ClCompile Include="CFarmLevelCollisionMap.cpp" />
+    <ClCompile Include="CFarmMapDirt.cpp" />
+    <ClCompile Include="CFarmMapFront.cpp" />
+    <ClCompile Include="CFarmMapStem.cpp" />
+    <ClCompile Include="CFarmStageBackMap.cpp" />
+    <ClCompile Include="CFarmStageGroundMap.cpp" />
+    <ClCompile Include="CFireWorkA.cpp" />
+    <ClCompile Include="CFireWorkB.cpp" />
+    <ClCompile Include="CFireWorkC.cpp" />
+    <ClCompile Include="CFireWorkLeader.cpp" />
+    <ClCompile Include="CJumpDust.cpp" />
+    <ClCompile Include="CKnockOutWidget.cpp" />
+    <ClCompile Include="CLeftTree.cpp" />
+    <ClCompile Include="CLightHouse.cpp" />
+    <ClCompile Include="CMDHR_Logo.cpp" />
+    <ClCompile Include="CMeteo.cpp" />
+    <ClCompile Include="CMeteoDustEffect.cpp" />
+    <ClCompile Include="CMoveDust.cpp" />
+    <ClCompile Include="COnionBase.cpp" />
+    <ClCompile Include="COnionTearsParryProjectile.cpp" />
+    <ClCompile Include="COnionTearsProjectile.cpp" />
+    <ClCompile Include="COverWorldColMap.cpp" />
+    <ClCompile Include="COverWorldFlag.cpp" />
+    <ClCompile Include="COverWorldMap.cpp" />
+    <ClCompile Include="COverWorldLevel.cpp" />
+    <ClCompile Include="COverWorldMap_Brush_Left.cpp" />
+    <ClCompile Include="COverWorldMap_Brush_Right.cpp" />
+    <ClCompile Include="COverWorldMoveDust.cpp" />
+    <ClCompile Include="CParryBase.cpp" />
+    <ClCompile Include="CParryBeadFirst.cpp" />
+    <ClCompile Include="CParryBeadSecond.cpp" />
+    <ClCompile Include="CParryBeadThird.cpp" />
+    <ClCompile Include="CParryEffect.cpp" />
+    <ClCompile Include="CParryTearDestroyEffect.cpp" />
+    <ClCompile Include="CPeashooter.cpp" />
+    <ClCompile Include="CBulletObject.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CCameraObject.cpp" />
+    <ClCompile Include="CCameraUpdate.cpp" />
+    <ClCompile Include="CCupHead.cpp" />
+    <ClCompile Include="CCupHead_State_Update.cpp" />
+    <ClCompile Include="CGunnerMonster.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CGameManager.cpp" />
+    <ClCompile Include="CMainWidget.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CNearingMonster.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CGravityBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CKnockbackBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Client.cpp" />
+    <ClCompile Include="CMonsterObject.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CPeashooter_EX.cpp" />
+    <ClCompile Include="CPeashotDeathEffect.cpp" />
+    <ClCompile Include="CPeashotSparkEffect.cpp" />
+    <ClCompile Include="CPeashot_Ex_DeathEffect.cpp" />
+    <ClCompile Include="CPenetratingBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CPlayerObject.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CPotatoBase.cpp" />
+    <ClCompile Include="CPotato_Attck_Parry_Effect.cpp" />
+    <ClCompile Include="CReadyWidget.cpp" />
+    <ClCompile Include="CRibby.cpp" />
+    <ClCompile Include="CRibbyWave.cpp" />
+    <ClCompile Include="CSceneMain.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CSceneManager.cpp" />
+    <ClCompile Include="CSceneStart.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CSpread.cpp" />
+    <ClCompile Include="CSpreadDeathEffect.cpp" />
+    <ClCompile Include="CSpreadHitEffect.cpp" />
+    <ClCompile Include="CSpreadSparkEffect.cpp" />
+    <ClCompile Include="CSpread_EX.cpp" />
+    <ClCompile Include="CSpread_Ex_DeathEffect.cpp" />
+    <ClCompile Include="CSpriteEffect.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CStartWidget.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CSustainedDamageBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CTalonBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CTarget.cpp" />
+    <ClCompile Include="CTargetExplosion.cpp" />
+    <ClCompile Include="CTearDestroyEffect.cpp" />
+    <ClCompile Include="CTheRootPack.cpp" />
+    <ClCompile Include="CTheRootPack_Dragon.cpp" />
+    <ClCompile Include="CTitleLevel.cpp" />
+    <ClCompile Include="CTitlePressButton.cpp" />
+    <ClCompile Include="CTitleSceneBackground.cpp" />
+    <ClCompile Include="CTitleSceneCupHeadAndMugMan.cpp" />
+    <ClCompile Include="CTornadoBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CTeacherGravityBullet.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CTutorialCollisionMap.cpp" />
+    <ClCompile Include="CTutorialLevel.cpp" />
+    <ClCompile Include="CTutorialMap.cpp" />
+    <ClCompile Include="CYouDiedWidget.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CTree_Island.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Client.ico" />
+    <Image Include="small.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\ColorMesh.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\ColorMesh.hlsl">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Color_Mesh.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.fx">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.hlsl">
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Update="C:\Users\assortrock\Documents\Visual Studio 2022\Projects\KDT4_JHJ\DirectX\Shader\Share.hlsli">
+      <FileType>Document</FileType>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Engine\Engine.vcxproj">
+      <Project>{4e899389-3080-428d-87a6-e35c1775fbe0}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Client_Seed.inl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

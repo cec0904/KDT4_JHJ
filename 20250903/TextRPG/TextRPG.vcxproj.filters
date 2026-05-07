@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{2f34823b-223f-471d-b691-b4e6af7e4c2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. CMainGame">
+      <UniqueIdentifier>{7541d36e-4578-47c0-8683-646073fd5b91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Define">
+      <UniqueIdentifier>{c3dbdb72-e73a-4f1f-b970-ed659e7966e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level">
+      <UniqueIdentifier>{b70bb716-b585-4479-b3ed-6c51dc6c4069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\01. MainMenu">
+      <UniqueIdentifier>{55777794-a6c0-4e3a-91f1-93ebf5664008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\02. JobSelect">
+      <UniqueIdentifier>{6b7eed1c-ce8c-4e35-b9d6-f29aaa9d149a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Objects">
+      <UniqueIdentifier>{c24ac4f6-0aa3-49ea-9264-da181c9c84d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design">
+      <UniqueIdentifier>{78df4da1-b12f-4a58-acde-28e0d3b06e13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\03. Village">
+      <UniqueIdentifier>{e331fa90-97ef-488f-a301-3b7f3d6ec0d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design\01. ConsoleMgr">
+      <UniqueIdentifier>{bc7ce822-8a7d-4c17-ba2b-f535608b90a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design\02. JobSystem">
+      <UniqueIdentifier>{c4449aae-68b9-4aee-aa2e-7e14242071e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Objects\01. Base">
+      <UniqueIdentifier>{4f6be3f4-c3ff-40d5-9943-a0009a55c96d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Objects\02. Player">
+      <UniqueIdentifier>{e60b7aed-3d4d-4512-af51-0192f7a745db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Objects\02. Monster">
+      <UniqueIdentifier>{0b5a101d-a707-4082-9981-b4432cb6125a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design\03. MonserSystem">
+      <UniqueIdentifier>{8daf9415-5c9f-4c1f-b92a-55e6c1edc474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\04. MonsterSelect">
+      <UniqueIdentifier>{8c9773b6-7dc3-4b31-b39d-7b6adfa7910d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\05. MonsterCreate">
+      <UniqueIdentifier>{bcab3a8b-232f-4fe6-8da5-a810d1255ed0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\06. Hunting">
+      <UniqueIdentifier>{81c6781d-cb94-4137-9100-6301b7d129cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design\04. FightMgr">
+      <UniqueIdentifier>{d4eab2d6-9298-499e-8175-bd2ca4157526}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\07. Win">
+      <UniqueIdentifier>{35b2a376-029b-4d3b-a618-c4726c0385be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\08. Lose">
+      <UniqueIdentifier>{7444b739-ac66-423b-b8bd-662f40283710}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\09. Draw">
+      <UniqueIdentifier>{5f5cb9f9-28de-4cc2-9b5f-5c9a4d60589c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\10. Shop">
+      <UniqueIdentifier>{bdb8e6a7-1452-4cd5-8033-9cf4969e8014}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Level\11. Inventory">
+      <UniqueIdentifier>{e5a912f0-46f5-479c-83b2-960538de846d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Design\05. TimeMgr">
+      <UniqueIdentifier>{cdfffbaa-ca3b-4704-b049-defa495a0fca}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="TextRPG.cpp">
+      <Filter>99. Default</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainGame.cpp">
+      <Filter>01. CMainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainMenu.cpp">
+      <Filter>03. Level\01. MainMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="CJobSelect.cpp">
+      <Filter>03. Level\02. JobSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="CVillage.cpp">
+      <Filter>03. Level\03. Village</Filter>
+    </ClCompile>
+    <ClCompile Include="CConsoleMgr.cpp">
+      <Filter>04. Design\01. ConsoleMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="JobSystem.cpp">
+      <Filter>04. Design\02. JobSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="CObj.cpp">
+      <Filter>05. Objects\01. Base</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>05. Objects\02. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonster.cpp">
+      <Filter>05. Objects\02. Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="MonsterSystem.cpp">
+      <Filter>04. Design\03. MonserSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonsterSelect.cpp">
+      <Filter>03. Level\04. MonsterSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonsterCreate.cpp">
+      <Filter>03. Level\05. MonsterCreate</Filter>
+    </ClCompile>
+    <ClCompile Include="CHunting.cpp">
+      <Filter>03. Level\06. Hunting</Filter>
+    </ClCompile>
+    <ClCompile Include="CFightMgr.cpp">
+      <Filter>04. Design\04. FightMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CWin.cpp">
+      <Filter>03. Level\07. Win</Filter>
+    </ClCompile>
+    <ClCompile Include="CLose.cpp">
+      <Filter>03. Level\08. Lose</Filter>
+    </ClCompile>
+    <ClCompile Include="CDraw.cpp">
+      <Filter>03. Level\09. Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="CShop.cpp">
+      <Filter>03. Level\10. Shop</Filter>
+    </ClCompile>
+    <ClCompile Include="CInventory.cpp">
+      <Filter>03. Level\11. Inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="CLevel.cpp">
+      <Filter>03. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeMgr.cpp">
+      <Filter>04. Design\05. TimeMgr</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainGame.h">
+      <Filter>01. CMainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="EnumList.h">
+      <Filter>02. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainMenu.h">
+      <Filter>03. Level\01. MainMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="CJobSelect.h">
+      <Filter>03. Level\02. JobSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="CConsoleMgr.h">
+      <Filter>04. Design\01. ConsoleMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="JobSystem.h">
+      <Filter>04. Design\02. JobSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="CVillage.h">
+      <Filter>03. Level\03. Village</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>02. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="MacroList.h">
+      <Filter>02. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CObj.h">
+      <Filter>05. Objects\01. Base</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>05. Objects\02. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonster.h">
+      <Filter>05. Objects\02. Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="MonsterSystem.h">
+      <Filter>04. Design\03. MonserSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonsterSelect.h">
+      <Filter>03. Level\04. MonsterSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonsterCreate.h">
+      <Filter>03. Level\05. MonsterCreate</Filter>
+    </ClInclude>
+    <ClInclude Include="CHunting.h">
+      <Filter>03. Level\06. Hunting</Filter>
+    </ClInclude>
+    <ClInclude Include="CFightMgr.h">
+      <Filter>04. Design\04. FightMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CWin.h">
+      <Filter>03. Level\07. Win</Filter>
+    </ClInclude>
+    <ClInclude Include="CLose.h">
+      <Filter>03. Level\08. Lose</Filter>
+    </ClInclude>
+    <ClInclude Include="CDraw.h">
+      <Filter>03. Level\09. Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="StructList.h">
+      <Filter>02. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CShop.h">
+      <Filter>03. Level\10. Shop</Filter>
+    </ClInclude>
+    <ClInclude Include="CInventory.h">
+      <Filter>03. Level\11. Inventory</Filter>
+    </ClInclude>
+    <ClInclude Include="CLevel.h">
+      <Filter>03. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeMgr.h">
+      <Filter>04. Design\05. TimeMgr</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
+  </ItemGroup>
+</Project>

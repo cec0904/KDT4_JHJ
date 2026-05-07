@@ -1,0 +1,49 @@
+Revision: 224
+Author: 20250901
+Date: 2025년 11월 27일 목요일 오전 10:24:04
+Message:
+20251127 오디오컴포넌트 사운드 완성!
+
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/AudioComponent.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/AudioComponent.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SpriteEffect.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SpriteEffect.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+Revision: 226
+Author: 20250901
+Date: 2025년 11월 27일 목요일 오후 5:41:34
+Message:
+Widget 과 버튼 구조 잡기
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DData.h
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneAssetManager.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneUIManager.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UIinfo.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Widget.h (O)
+

@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{2c38a50f-0e96-47a3-aed4-50d69277b0c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. WinMain">
+      <UniqueIdentifier>{8a5099e4-0fed-406e-92a6-61612c6f8a48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. PreCompileHeader">
+      <UniqueIdentifier>{17b68858-11b3-4d7c-baad-f174c1846d5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="03. GameClientContent">
+      <UniqueIdentifier>{9eee68c3-21dd-4150-9a3f-d0ca5c8d5170}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. Level">
+      <UniqueIdentifier>{0e214869-8794-444b-82ec-f396b0b264ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore">
+      <UniqueIdentifier>{aaaeb9de-19ae-4610-bcf3-424b561ad0d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object">
+      <UniqueIdentifier>{11b477e5-5f59-4fe0-ba1f-a49f72e379d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\01. Player">
+      <UniqueIdentifier>{de204aaa-bb76-48fe-a3ec-91334cb7a8eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore\01. GameManager">
+      <UniqueIdentifier>{9a2f79b8-0841-47b4-a73c-d45e2d0a96b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet">
+      <UniqueIdentifier>{e7592944-ea53-4256-98f7-ff0ed15650ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97. Defines">
+      <UniqueIdentifier>{bba358c5-7724-4994-b5d4-6627607a55db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\03. Monster">
+      <UniqueIdentifier>{4cf80cb1-d9ad-4404-86ea-81862df4022e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\03. Monster\01. Elf">
+      <UniqueIdentifier>{6e9887af-703b-46ce-bd8b-068765ddd275}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\03. Monster\00. Base">
+      <UniqueIdentifier>{8a36166c-baad-4df9-b218-3db0f34d1aaf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\00. CBullet">
+      <UniqueIdentifier>{e46731c6-e063-4eb1-9b64-a22df796e1b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\01. CGravityBullet">
+      <UniqueIdentifier>{da70f3dd-0152-4a5c-aeaa-bd6b5c76c7e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\02. CKnockBackBullet">
+      <UniqueIdentifier>{011407a2-84a0-40dd-beb3-b4bb90db119c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\03. CTalonBullet">
+      <UniqueIdentifier>{adecb4e3-713f-4b08-8efa-9d9d9696035e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\04. CTornadoBullet">
+      <UniqueIdentifier>{a09b6849-ac62-43f9-8b16-4af2797fefa5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\04. CTeacherBullet">
+      <UniqueIdentifier>{1f1d2453-53f9-4254-8d21-71a9feecb06b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet\04. CTeacherBullet\00. CTracherGravityBullet">
+      <UniqueIdentifier>{e5b4b5f8-7ef8-4642-b7d6-23549774de37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. Level\04. Manager">
+      <UniqueIdentifier>{324b4ba2-a31b-42c2-94cf-b6b5258bc939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. Level\04. Manager\CScene_Mgr">
+      <UniqueIdentifier>{8b290160-7adf-4729-abfb-7806b66fc193}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\03. Monster\02. NearingMonster">
+      <UniqueIdentifier>{334562c4-78b5-4d33-a047-7770f945b8e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\03. ContentManager">
+      <UniqueIdentifier>{51d89080-2be6-4e9e-8098-0cce6d691d0f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>01. WinMain</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneMain.h">
+      <Filter>03. GameClientContent\02. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayerObject.h">
+      <Filter>03. GameClientContent\01. Object\01. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameManager.h">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Enum.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="CGunnerMonster.h">
+      <Filter>03. GameClientContent\01. Object\03. Monster\01. Elf</Filter>
+    </ClInclude>
+    <ClInclude Include="CNearingMonster.h">
+      <Filter>03. GameClientContent\01. Object\03. Monster\02. NearingMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonsterObject.h">
+      <Filter>03. GameClientContent\01. Object\03. Monster\00. Base</Filter>
+    </ClInclude>
+    <ClInclude Include="CBulletObject.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\00. CBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CGravityBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\01. CGravityBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CKnockbackBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\02. CKnockBackBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CTalonBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\03. CTalonBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CTornadoBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\04. CTornadoBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CTeacherGravityBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\04. CTeacherBullet\00. CTracherGravityBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneManager.h">
+      <Filter>03. GameClientContent\02. Level\04. Manager\CScene_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Defines.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_EnumClass.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Macro.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="Client_Struct_List.h">
+      <Filter>97. Defines</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Client.cpp">
+      <Filter>01. WinMain</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneMain.cpp">
+      <Filter>03. GameClientContent\02. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayerObject.cpp">
+      <Filter>03. GameClientContent\01. Object\01. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameManager.cpp">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CGunnerMonster.cpp">
+      <Filter>03. GameClientContent\01. Object\03. Monster\01. Elf</Filter>
+    </ClCompile>
+    <ClCompile Include="CNearingMonster.cpp">
+      <Filter>03. GameClientContent\01. Object\03. Monster\02. NearingMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonsterObject.cpp">
+      <Filter>03. GameClientContent\01. Object\03. Monster\00. Base</Filter>
+    </ClCompile>
+    <ClCompile Include="CBulletObject.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\00. CBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CGravityBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\01. CGravityBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CKnockbackBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\02. CKnockBackBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CTalonBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\03. CTalonBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CTornadoBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\04. CTornadoBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CTeacherGravityBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet\04. CTeacherBullet\00. CTracherGravityBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneManager.cpp">
+      <Filter>03. GameClientContent\02. Level\04. Manager\CScene_Mgr</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

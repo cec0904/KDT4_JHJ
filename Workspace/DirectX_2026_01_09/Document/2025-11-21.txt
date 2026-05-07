@@ -1,0 +1,30 @@
+Revision: 206
+Author: 20250901
+Date: 2025년 11월 21일 금요일 오후 4:17:32
+Message:
+스프라이트 컴포넌트
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/ColorMesh.cso
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Mesh.cso
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/ColorMesh.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Share.fx (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Sprite.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MeshComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MeshComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SceneComponent.h (O)
+
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.cpp (X)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (X)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (X)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/CBufferContainer.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ShaderManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/SpriteCBuffer.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/SpriteCBuffer.h (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/SpriteShader.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/SpriteShader.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/TransformCBuffer.h (O)

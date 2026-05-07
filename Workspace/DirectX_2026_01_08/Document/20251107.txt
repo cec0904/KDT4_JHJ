@@ -1,0 +1,74 @@
+Revision: 182
+Author: 20250901
+Date: 2025년 11월 7일 금요일 오후 1:48:43
+Message:
+20251107 ObjectSpawnPoint 만들기.
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/GunnerMonster.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/NearingMonster.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/ObjectSpawnPoint.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/ObjectSpawnPoint.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SceneObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+Revision: 183
+Author: 20250901
+Date: 2025년 11월 7일 금요일 오후 3:08:11
+Message:
+원 충돌체 만들기.
+Collision에 원충돌 만들어보자
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Mesh/MeshManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderAABB2D.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderSphere2D.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderSphere2D.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Revision: 184
+Author: 20250901
+Date: 2025년 11월 7일 금요일 오후 5:41:58
+Message:
+원충돌 구현.
+사각형 - 원 충돌 구현해보기!
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp (O)
+

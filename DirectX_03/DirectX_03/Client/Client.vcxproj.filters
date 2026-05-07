@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99. Default">
+      <UniqueIdentifier>{2c38a50f-0e96-47a3-aed4-50d69277b0c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. WinMain">
+      <UniqueIdentifier>{8a5099e4-0fed-406e-92a6-61612c6f8a48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98. PreCompileHeader">
+      <UniqueIdentifier>{17b68858-11b3-4d7c-baad-f174c1846d5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="03. GameClientContent">
+      <UniqueIdentifier>{9eee68c3-21dd-4150-9a3f-d0ca5c8d5170}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\02. Level">
+      <UniqueIdentifier>{0e214869-8794-444b-82ec-f396b0b264ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore">
+      <UniqueIdentifier>{aaaeb9de-19ae-4610-bcf3-424b561ad0d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Manager">
+      <UniqueIdentifier>{324b4ba2-a31b-42c2-94cf-b6b5258bc939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Manager\01. Scene_Mgr">
+      <UniqueIdentifier>{e8549ebb-0a4c-40c3-bce0-ce2d6df61941}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object">
+      <UniqueIdentifier>{11b477e5-5f59-4fe0-ba1f-a49f72e379d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\01. Player">
+      <UniqueIdentifier>{de204aaa-bb76-48fe-a3ec-91334cb7a8eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. GameCore\01. GameManager">
+      <UniqueIdentifier>{9a2f79b8-0841-47b4-a73c-d45e2d0a96b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. GameClientContent\01. Object\02. Bullet">
+      <UniqueIdentifier>{e7592944-ea53-4256-98f7-ff0ed15650ce}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>99. Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>01. WinMain</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneMain.h">
+      <Filter>03. GameClientContent\02. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneManager.h">
+      <Filter>04. Manager\01. Scene_Mgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayerObject.h">
+      <Filter>03. GameClientContent\01. Object\01. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameManager.h">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CBulletObject.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="CTornadoBullet.h">
+      <Filter>03. GameClientContent\01. Object\02. Bullet</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Client.cpp">
+      <Filter>01. WinMain</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>98. PreCompileHeader</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneMain.cpp">
+      <Filter>03. GameClientContent\02. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneManager.cpp">
+      <Filter>04. Manager\01. Scene_Mgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayerObject.cpp">
+      <Filter>03. GameClientContent\01. Object\01. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameManager.cpp">
+      <Filter>02. GameCore\01. GameManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CBulletObject.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="CTornadoBullet.cpp">
+      <Filter>03. GameClientContent\01. Object\02. Bullet</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

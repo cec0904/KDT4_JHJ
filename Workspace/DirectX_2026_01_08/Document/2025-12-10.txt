@@ -1,0 +1,14 @@
+Revision: 244
+Author: 20250901
+Date: 2025년 12월 8일 월요일 오후 2:05:08
+Message:
+20251208 Font 버그수정.
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Asset/Font/Griu.ttf (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/KDT4Framework_Debug.exe (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/Font.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/Font.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontCollection.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Font/FontManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/HeadInfo.cpp (O)
+

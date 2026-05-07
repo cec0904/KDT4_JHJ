@@ -1,0 +1,126 @@
+Revision: 218
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오전 10:21:33
+Message:
+20251126 알파블랜드 / 샘플러 / 캐릭터 애니메이션 변경 /  함수 바인드
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2D.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Animation/Animation2DSequence.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/MovementComponent.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.h (O)
+
+
+
+
+
+
+
+
+
+
+Revision: 219
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오전 11:00:15
+Message:
+이펙트 뛰어보기
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Animation/Animation2DManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/BulletObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SpriteEffect.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SpriteEffect.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Input.h (O)
+
+
+
+
+
+Revision: 220
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오후 5:12:09
+Message:
+사운드 구조 시작
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/Shader/Sprite.fx (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/AssetManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Material/MaterialManager.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/Texture.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Device.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Gameinfo.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RasterizerState.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RasterizerState.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Render/RenderStateManager.h (O)
+
+
+
+Revision: 221
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오후 5:46:37
+Message: ConstantBuffer 수정
+
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Texture/TextureManager.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/GameManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/SpriteEffect.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Shader/ConstantBuffer.cpp (O)
+
+Revision: 222
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오후 5:46:58
+Message: KDT4Framework_Debug.exe 추가
+
+----
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/KDT4Framework_Debug.exe (Copy from path: /branch/KDT4Framework/KDT4Framework/KDT4Framework/Bin/KDT4Framework_Debug.exe, Revision, 177)
+
+
+Revision: 223
+Author: 20250901
+Date: 2025년 11월 26일 수요일 오후 5:52:30
+Message:
+오타 수정
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/Sound.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/PlayerObject.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/TalonR.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/TalonR.h (O)
+
+
+
+
+
+
+
+

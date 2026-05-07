@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CMemoryDebuger" Collapsed="true">
+    <Position X="3" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAQAAAAAAAAAAAAIAAAAAAAAAAAAAAAAgAQAAAAA=</HashCode>
+      <FileName>CMemoryDebuger.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FVector2D" Collapsed="true">
+    <Position X="6.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAoAAAAAUAEAAQBACAAAAAAAAABgAAAAAAA=</HashCode>
+      <FileName>FVector2D.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FVector3D" Collapsed="true">
+    <Position X="3" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACEAAIAAAAAUAEAAQBACAAAAAAAAADgAQAAAAA=</HashCode>
+      <FileName>FVector3D.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FVector4D" Collapsed="true">
+    <Position X="4.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAGAACAAAAAAgAAQAEAAQCABAAAAAAAAAhgARAAAAA=</HashCode>
+      <FileName>FVector4D.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CGameEngineConsole" Collapsed="true">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAEAAAACACAAAAAAAAAAAEAAEAAAAAABAAABAA=</HashCode>
+      <FileName>CGameEngineConsole.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CAssetManager" Collapsed="true">
+    <Position X="3" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAEACAAAAAAA=</HashCode>
+      <FileName>CAssetManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice" Collapsed="true">
+    <Position X="4.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAABACAAAAMAWAAAAAAAAAAIAEAgAAAABAADEQAAAI=</HashCode>
+      <FileName>CDevice.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CTimer" Collapsed="true">
+    <Position X="4.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABYAEAAAAAAAAAAAAAACAAAAEAAAAAAAAAACIAAAAAA=</HashCode>
+      <FileName>CTimer.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CAsset" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>CAsset.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CMesh" Collapsed="true">
+    <Position X="0.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAIACAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CMesh.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CStaticMesh" Collapsed="true">
+    <Position X="0.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CStaticMesh.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CObject" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAACAAAAAAAIAAAAAAAAEAAABAAAAA=</HashCode>
+      <FileName>CObject.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="FRect" Collapsed="true">
+    <Position X="3" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAQAAAAAAIEAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>Engine_Struct_List.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Font Name="맑은 고딕" Size="9" />
+</ClassDiagram>

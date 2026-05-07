@@ -1,0 +1,32 @@
+Revision: 237
+Author: 20250901
+Date: 2025년 12월 3일 수요일 오전 10:30:24
+Message:
+20251203 씬전환 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Asset/Sound/SoundManager.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/SpriteComponent.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/CameraManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/CameraManager.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/Scene.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneCollision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneMain.cpp (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneManager.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneManager.h (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneStart.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Scene/SceneStart.h (O)
+
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/Common/Button.cpp (O)
+
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/StartWidget.cpp (O)
+Added : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/UI/UserWidget/StartWidget.h (O)
+
+
+

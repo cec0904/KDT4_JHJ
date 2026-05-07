@@ -1,0 +1,14 @@
+Revision: 187
+Author: 20250901
+Date: 2025년 11월 10일 월요일 오후 5:50:12
+Message:
+OBB랑 AABB Sphere 충돌 
+----
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Collision.h (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderAABB2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderOBB2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Component/ColliderSphere2D.cpp (O)
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.cpp
+Modified : /branch/KDT4Framework/KDT4Framework/KDT4Framework/include/Object/MonsterObject.h (O)
+
